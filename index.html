@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop beautiful fashion pieces at Bumbea.">
+  <title>Bumbea | By Ruthy</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="announcement">
+    Welcome to Bumbea — A little extra, always!
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      BUMBEA
+      <span>BY RUTHY ♡</span>
+    </a>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+      Bag (<span id="cartCount">0</span>)
+    </button>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO BUMBEA</p>
+
+        <h1>Pretty things.<br>
+          Pretty girls.<br>
+          <span>Pretty confidence.</span>
+        </h1>
+
+        <p class="hero-description">
+          Your favourite destination for beautiful everyday fashion.
+          Dress cute, feel confident and always be a little extra.
+        </p>
+
+        <a href="#shop" class="primary-button">SHOP THE COLLECTION</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="CEO .jpeg" alt="Bumbea brand model">
+        <div class="image-caption">A little extra, always ♡</div>
+      </div>
+
+      <div class="floating-decoration">♡</div>
+    </section>
+
+    <section class="benefits">
+      <div>♡ Carefully selected pieces</div>
+      <div>♡ Beautiful packaging</div>
+      <div>♡ Shopping made easy</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE BUMBEA EDIT</p>
+        <h2>Shop our collection</h2>
+        <p>Pieces that make you feel pretty and confident.</p>
+      </div>
+
+      <div class="categories">
+        <button class="category active" data-category="all">All</button>
+        <button class="category" data-category="bumshorts">Bumshorts</button>
+        <button class="category" data-category="tops">Basic tops</button>
+        <button class="category" data-category="checkers">Checkers</button>
+        <button class="category" data-category="capri jeans">Capri jeans</button>
+        <button class="category" data-category="sets">Sets</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <div class="about-decoration">♡</div>
+        <p>Made for the girl who loves to stand out.</p>
+      </div>
+
+      <div class="about-content">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>Welcome to the Bumbea girl era.</h2>
+        <p>
+          Bumbea is more than a fashion brand. It's about confidence,
+          femininity and expressing yourself through beautiful pieces.
+        </p>
+        <p>
+          We believe every girl deserves to feel good in what she wears.
+          Thank you for being part of our journey.
+        </p>
+        <strong>To be a baddie is to shop from Bumbea.</strong>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">WE ARE HERE FOR YOU</p>
+      <h2>Let's talk, pretty girl.</h2>
+      <p>Questions, complaints or enquiries? Reach out to us.</p>
+
+     <a class="primary-button whatsapp-link"
+
+   href="https://wa.me/2349040041973"
+
+   target="_blank"
+
+   rel="noopener noreferrer">
+
+   CHAT WITH US ON WHATSAPP
+
+</a
+      <form id="complaintForm" class="complaint-form">
+        <h3>Send us a message</h3>
+        <input type="text" id="customerName" placeholder="Your name" required>
+        <input type="email" id="customerEmail" placeholder="Your email" required>
+        <textarea id="customerMessage" placeholder="How can we help you?" required></textarea>
+        <button type="submit" class="primary-button">SEND MESSAGE</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#" class="logo">BUMBEA <span>BY RUTHY ♡</span></a>
+    <p>To be a baddie is to shop from Bumbea.</p>
+    <p>© <span id="year"></span> Bumbea. All rights reserved.</p>
+  </footer>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2>Your shopping bag</h2>
+      <button id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cartItems"></div>
+    <div class="cart-total" id="cartTotal">Total: ₦0</div>
+    <button class="primary-button" id="checkoutButton">
+      CHECK OUT ON WHATSAPP
+    </button>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
