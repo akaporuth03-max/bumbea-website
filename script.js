@@ -216,7 +216,107 @@ const products = [
             images: ["Striped Top & Heart Bumshort.jpeg"]
         }
     }
-}
+},
+{
+  id: 14,
+  name: "Flower Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["flower top.jpeg"] }
+  }
+},
+{
+  id: 15,
+  name: "Miami Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["miami top.jpeg"] }
+  }
+},
+{
+  id: 16,
+  name: "Not For Masses Top",
+  price: 7500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["not for masses top.jpeg"] }
+  }
+},
+{
+  id: 17,
+  name: "Not Your Body",
+  price: 6500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["not your body top.jpeg"] }
+  }
+},
+{
+  id: 18,
+  name: "Not Your Body 2",
+  price: 6500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["not your body top 2.jpeg"] }
+  }
+},
+{
+  id: 19,
+  name: "My Pleasure Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["my pleasure top.jpeg"] }
+  }
+},
+{
+  id: 20,
+  name: "The Best Way Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["the best way top.jpeg"] }
+  }
+},
+{
+  id: 21,
+  name: "The Best Way Top 2",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["the best way top 2.jpeg"] }
+  }
+},
+{
+  id: 22,
+  name: "Kai Top",
+  price: 7500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["Kai top.jpeg"] }
+  }
+},
+{
+  id: 23,
+  name: "Alley Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One size"],
+  colours: {
+    "One size": { stock: 1, images: ["alley top.jpeg"] }
+  }
+},
 ];
 
 // ======================================
