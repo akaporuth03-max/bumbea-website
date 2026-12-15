@@ -162,7 +162,7 @@ const products = [
     category: "bumshorts",
     sizes: ["Small", "Medium"],
     colours: {
-      "Standard": { stock: 5, images: ["rope bumshort.jpeg"] }
+      "Standard": { stock: 2, images: ["rope bumshort.jpeg"] }
     }
   },
 
@@ -173,10 +173,11 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      "Standard": { stock: 5, images: ["top and rope bumshort combo.jpeg"] }
+      "Standard": { stock: 1, images: ["top and rope bumshort combo.jpeg"] }
     }
   },
 
+  
   {
     id: 11,
     name: "Capribasic Combo",
@@ -188,7 +189,34 @@ const products = [
       Yellow: { stock: 1, images:  ["black and yellow combo.jpeg"] },
       Red: { stock: 1, images: ["red and black combo.jpeg"] }
     }
-  }
+  },
+  {
+    id: 12,
+    name: "Polka Dot Top & Bumshort Set",
+    price: 13000,
+    category: "sets",
+    sizes: ["Small", "Medium"],
+    colours: {
+        Standard: {
+            stock: 1,
+            images: ["Navy Polka Dot Set.jpeg"]
+        }
+    }
+},
+
+{
+    id: 13,
+    name: "Striped Top & Heart Bumshort Set",
+    price: 13500,
+    category: "sets",
+    sizes: ["Medium"],
+    colours: {
+        Standard: {
+            stock: 1,
+            images: ["Striped Top & Heart Bumshort.jpeg"]
+        }
+    }
+}
 ];
 
 // ======================================
