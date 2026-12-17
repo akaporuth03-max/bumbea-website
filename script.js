@@ -60,7 +60,7 @@ const products = [
   {
     id: 3,
     name: "Checkers Crop Shirt",
-    price: 5500,
+    price: 6000,
     category: "checkers",
     sizes: ["Small", "Medium"],
     colours: {
@@ -134,7 +134,7 @@ const products = [
   {
     id: 7,
     name: "Hello Kitty Bum Shorts",
-    price: 7500,
+    price: 8000,
     category: "bumshorts",
     sizes: ["Small", "Medium"],
     colours: {
@@ -181,7 +181,7 @@ const products = [
   {
     id: 11,
     name: "Capribasic Combo",
-    price: 11000,
+    price: 12000,
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
@@ -193,7 +193,7 @@ const products = [
   {
     id: 12,
     name: "Polka Dot Top & Bumshort Set",
-    price: 13000,
+    price: 12000,
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
@@ -207,7 +207,7 @@ const products = [
 {
     id: 13,
     name: "Striped Top & Heart Bumshort Set",
-    price: 13500,
+    price: 13000,
     category: "sets",
     sizes: ["Medium"],
     colours: {
@@ -240,7 +240,7 @@ const products = [
 {
   id: 16,
   name: "Not For Masses Top",
-  price: 7500,
+  price: 8500,
   category: "basic top",
   sizes: ["One size"],
   colours: {
@@ -270,7 +270,7 @@ const products = [
 {
   id: 19,
   name: "My Pleasure Top",
-  price: 8500,
+  price: 9000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
@@ -280,7 +280,7 @@ const products = [
 {
   id: 20,
   name: "The Best Way Top",
-  price: 8500,
+  price: 9000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
@@ -290,7 +290,7 @@ const products = [
 {
   id: 21,
   name: "The Best Way Top 2",
-  price: 8500,
+  price: 9000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
@@ -300,7 +300,7 @@ const products = [
 {
   id: 22,
   name: "Kai Top",
-  price: 7500,
+  price: 8000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
@@ -309,13 +309,30 @@ const products = [
 },
 {
   id: 23,
-  name: "Alley Top",
-  price: 8500,
+  name: "Spider Top",
+  price: 10000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["alley top.jpeg"] }
+    "One size": { stock: 1, images: ["spider top.jpeg"] }
   }
+},
+{
+    id: 24,
+    name: "Bubble Pant Set",
+    price: 12000,
+    category: "sets",
+    sizes: ["Yellow", "Pink"],
+    colours: {
+        "Yellow": {
+            stock: 2,
+            images: ["yellow bubble pant.jpeg"]
+        },
+        "Pink": {
+            stock: 1,
+            images: ["pink bubble pant.jpeg"]
+        }
+    }
 },
 ];
 
