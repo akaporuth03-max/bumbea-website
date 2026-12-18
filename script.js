@@ -75,7 +75,7 @@ const products = [
   {
     id: 4,
     name: "Basic Top",
-    price: 5000,
+    price: 4800,
     category: "basic tops",
     sizes: ["Small", "Medium"],
     colours: {
@@ -173,7 +173,7 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      "Standard": { stock: 1, images: ["top and rope bumshort combo.jpeg"] }
+      "One design": { stock: 1, images: ["top and rope bumshort combo.jpeg"] }
     }
   },
 
@@ -224,7 +224,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["flower top.jpeg"] }
+    "One colour": { stock: 1, images: ["flower top.jpeg"] }
   }
 },
 {
@@ -234,17 +234,17 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["miami top.jpeg"] }
+    "One colour": { stock: 1, images: ["miami top.jpeg"] }
   }
 },
 {
   id: 16,
   name: "Not For Masses Top",
-  price: 8500,
+  price: 8000,
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["not for masses top.jpeg"] }
+    "One colour": { stock: 1, images: ["not for masses top.jpeg"] }
   }
 },
 {
@@ -254,7 +254,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["not your body top.jpeg"] }
+    "Yellow": { stock: 1, images: ["not your body top.jpeg"] }
   }
 },
 {
@@ -264,7 +264,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["not your body top 2.jpeg"] }
+    "Red": { stock: 1, images: ["not your body top 2.jpeg"] }
   }
 },
 {
@@ -274,7 +274,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["my pleasure top.jpeg"] }
+    "One color": { stock: 1, images: ["my pleasure top.jpeg"] }
   }
 },
 {
@@ -284,7 +284,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["the best way top.jpeg"] }
+    "Red": { stock: 1, images: ["the best way top.jpeg"] }
   }
 },
 {
@@ -294,7 +294,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["the best way top 2.jpeg"] }
+    "White": { stock: 1, images: ["the best way top 2.jpeg"] }
   }
 },
 {
@@ -304,7 +304,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["Kai top.jpeg"] }
+    "One colour": { stock: 1, images: ["Kai top.jpeg"] }
   }
 },
 {
@@ -314,7 +314,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One size": { stock: 1, images: ["spider top.jpeg"] }
+    "One colour": { stock: 1, images: ["spider top.jpeg"] }
   }
 },
 {
