@@ -319,7 +319,7 @@ const products = [
 },
 {
     id: 24,
-    name: "Bubble Pant Set",
+    name: "Bubble Pant",
     price: 12000,
     category: "sets",
     sizes: ["Yellow", "Pink"],
