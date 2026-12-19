@@ -334,6 +334,112 @@ const products = [
         }
     }
 },
+{
+    id: 25,
+    name: "Smiling Crop Shirt",
+    price: 6000,
+    category: "crop shirts",
+    sizes: ["Medium"],
+    colours: {
+        "Lilac": {
+            stock: 1,
+            images: ["crop shirt 1.jpeg"]
+        },
+        "Blue": {
+            stock: 1,
+            images: ["crop shirt 2.jpeg"]
+        },
+        "Yellow": {
+            stock: 1,
+            images: ["crop shirt 3.jpeg"]
+        },
+        "Peach": {
+            stock: 1,
+            images: ["crop shirt 4.jpeg"]
+        },
+        "Pink": {
+            stock: 1,
+            images: ["crop shirt 5.jpeg"]
+        }
+    }
+},
+{
+    id: 26,
+    name: "Yellow Print Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["Large"],
+    colours: {
+        "Yellow Print": {
+            stock: 1,
+            images: ["yellow baggy jean.jpeg"]
+        }
+    }
+},
+{
+    id: 27,
+    name: "Black Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["Large"],
+    colours: {
+        "Black": {
+            stock: 1,
+            images: ["black baggy jean.jpeg"]
+        }
+    }
+},
+{
+    id: 28,
+    name: "Miu Miu Baggy Jean",
+    price: 9500,
+    category: "baggy jean",
+    sizes: ["Medium"],
+    colours: {
+        "Blue": {
+            stock: 1,
+            images: ["miu miu baggy jean.jpeg"]
+        }
+    }
+},
+{
+    id: 29,
+    name: "Cherry Baggy Jean",
+    price: 8000,
+    category: "baggy jean",
+    sizes: ["Medium"],
+    colours: {
+        "Blue": {
+            stock: 1,
+            images: ["cherry baggy jean.jpeg"]
+        }
+    }
+},
+{
+
+id: 30,
+
+    name: "Light Blue Baggy Jean",
+
+    price: 10000,
+
+    category: "baggy jean",
+
+    sizes: ["Small"],
+
+    colours: {
+
+        "Light Blue": {
+
+            stock: 1,
+
+            images: ["light blue baggy jean.jpeg"]
+
+        }
+
+    }
+
+},
 ];
 
 // ======================================
