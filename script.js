@@ -21,7 +21,7 @@ const products = [
   sizes: ["Small", "Medium"],
   colours: {
     Yellow: {
-      stock: 2,
+      stock: 1,
       images: ["yellow capri jean.jpeg"]
     },
     Red: {
@@ -49,7 +49,7 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      Yellow: { stock: 1, images: ["checkers combo 5.jpeg"] },
+      Yellow: { stock: 0, images: ["checkers combo 5.jpeg"] },
       Green: { stock: 1, images: ["checkers combo 3.jpeg" ] },
       Pink: { stock: 1, images: ["checkers combo 1.jpeg"] },
       White: { stock: 1, images: ["checkers combo 2.jpeg"] },
@@ -64,7 +64,7 @@ const products = [
     category: "checkers",
     sizes: ["Small", "Medium"],
     colours: {
-      Yellow: { stock: 1, images: ["checkers top 5.jpeg"] },
+      Yellow: { stock: 0, images: ["checkers top 5.jpeg"] },
       Green: { stock: 1, images: ["checkers top 3.jpeg"] },
       Red: { stock: 1, images: ["checkers top 4.jpeg"] },
       Purple: { stock: 1, images: ["checkers top 2.jpeg"] },
@@ -173,7 +173,7 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      "One design": { stock: 1, images: ["top and rope bumshort combo.jpeg"] }
+      "One design": { stock: 0, images: ["top and rope bumshort combo.jpeg"] }
     }
   },
 
@@ -314,7 +314,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One colour": { stock: 1, images: ["spider top.jpeg"] }
+    "One colour": { stock: 0, images: ["spider top.jpeg"] }
   }
 },
 {
@@ -350,11 +350,11 @@ const products = [
             images: ["crop shirt 2.jpeg"]
         },
         "Yellow": {
-            stock: 1,
+            stock: 0,
             images: ["crop shirt 3.jpeg"]
         },
         "Peach": {
-            stock: 1,
+            stock: 0,
             images: ["crop shirt 4.jpeg"]
         },
         "Pink": {
@@ -384,7 +384,7 @@ const products = [
     sizes: ["Large"],
     colours: {
         "Black": {
-            stock: 1,
+            stock: 0,
             images: ["black baggy jean.jpeg"]
         }
     }
@@ -431,7 +431,7 @@ id: 30,
 
         "Light Blue": {
 
-            stock: 1,
+            stock: 0,
 
             images: ["light blue baggy jean.jpeg"]
 
@@ -490,8 +490,9 @@ function displayProducts(category = "all") {
 
     return `
       <article class="product-card">
-
+a
         <div class="product-image">
+        ${stock === 0 ? '<span class="sold-out-badge">SOLD OUT</span>' : ''}
           <img
             src="${imagePath(firstImage)}"
             alt="${product.name}"
