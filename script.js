@@ -65,10 +65,10 @@ const products = [
     sizes: ["Small", "Medium"],
     colours: {
       Yellow: { stock: 0, images: ["checkers top 5.jpeg"] },
-      Green: { stock: 1, images: ["checkers top 3.jpeg"] },
-      Red: { stock: 1, images: ["checkers top 4.jpeg"] },
-      Purple: { stock: 1, images: ["checkers top 2.jpeg"] },
-      "Mixed Colour": { stock: 1, images: ["checkers top 1.jpeg",] }
+      Green: { stock: 2, images: ["checkers top 3.jpeg"] },
+      Red: { stock: 0, images: ["checkers top 4.jpeg"] },
+      Purple: { stock: 0, images: ["checkers top 2.jpeg"] },
+      "Mixed Colour": { stock: 0, images: ["checkers top 1.jpeg",] }
     }
   },
 
@@ -102,14 +102,14 @@ const products = [
       ]
     },
     White: {
-      stock: 1,
+      stock: 0,
       images: [
         "belt bumshort 2.jpeg",
         "belt bumshort 2b.jpeg"
       ]
     },
     Yellow: {
-      stock: 1,
+      stock: 0,
       images: [
         "belt bumshort 3.jpeg",
         "belt bumshort 3b.jpeg"
@@ -126,7 +126,7 @@ const products = [
     sizes: ["Small", "Medium"],
     colours: {
        jean: { stock: 1, images: ["bumshort jean1.jpeg"] },
-       jean: { stock: 1, images: ["bumshort jean2.jpeg"] },
+       jean: { stock: 0, images: ["bumshort jean2.jpeg"] },
       
     }
   },
@@ -138,8 +138,8 @@ const products = [
     category: "bumshorts",
     sizes: ["Small", "Medium"],
     colours: {
-      pink: { stock: 1, images: ["hello kitty 2.jpeg"] },
-      jean: { stock: 1, images: ["hello kitty bumshort 1.jpeg"] },
+      pink: { stock: 0, images: ["hello kitty 2.jpeg"] },
+      jean: { stock: 0, images: ["hello kitty bumshort 1.jpeg"] },
       
     }
   },
@@ -151,7 +151,7 @@ const products = [
     category: "bumshorts",
     sizes: ["Small", "Medium"],
     colours: {
-      "Standard": { stock: 1, images: ["kitty bumshort.jpeg"] }
+      "Standard": { stock: 0, images: ["kitty bumshort.jpeg"] }
     }
   },
 
@@ -162,7 +162,7 @@ const products = [
     category: "bumshorts",
     sizes: ["Small", "Medium"],
     colours: {
-      "Standard": { stock: 2, images: ["rope bumshort.jpeg"] }
+      "Standard": { stock: 1, images: ["rope bumshort.jpeg"] }
     }
   },
 
@@ -185,8 +185,8 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      Pink: { stock: 1, images: ["pink andblack combo.jpeg"] },
-      Yellow: { stock: 1, images:  ["black and yellow combo.jpeg"] },
+      Pink: { stock: 0, images: ["pink andblack combo.jpeg"] },
+      Yellow: { stock: 0, images:  ["black and yellow combo.jpeg"] },
       Red: { stock: 1, images: ["red and black combo.jpeg"] }
     }
   },
@@ -198,7 +198,7 @@ const products = [
     sizes: ["Small", "Medium"],
     colours: {
         Standard: {
-            stock: 1,
+            stock: 0,
             images: ["Navy Polka Dot Set.jpeg"]
         }
     }
@@ -212,7 +212,7 @@ const products = [
     sizes: ["Medium"],
     colours: {
         Standard: {
-            stock: 1,
+            stock: 0,
             images: ["Striped Top & Heart Bumshort.jpeg"]
         }
     }
