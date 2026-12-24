@@ -1018,3 +1018,12 @@ body.contact-page form button:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(217, 79, 145, 0.2);
 }
+@media (max-width: 700px) {
+    .shop-page .shop-section h1 {
+        font-size: 25px !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+        margin-bottom: 18px !important;
+        letter-spacing: -1px;
+    }
+}
