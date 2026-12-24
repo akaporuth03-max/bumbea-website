@@ -845,17 +845,44 @@ footer p {
 
 @media (max-width: 700px) {
   .shop-page .shop-section {
-    grid-template-columns: 1fr;
-  }
+    display: grid;
+    grid-template-columns: 105px minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+}
 
-  .shop-page .categories {
+.shop-page .shop-section h1 {
+    grid-column: 1 / -1;
+}
+
+.shop-page .categories {
+    width: 105px;
+    min-width: 0;
+    padding: 8px 5px;
+    gap: 8px;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 10px;
+    max-height: 75vh;
+    overflow-y: auto;
+}
+
+.shop-page .category {
     width: 100%;
     min-width: 0;
-  }
+    padding: 9px 5px;
+    font-size: 11px;
+    text-align: center;
+    border-radius: 9px;
+}
 
-  .shop-page .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.shop-page .product-grid {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
 }
 /* =================================
    BUMBEA CONTACT PAGE
