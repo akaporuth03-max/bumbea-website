@@ -1103,3 +1103,23 @@ body.contact-page form button:hover {
     font-size: 13px !important;
   }
 }
+
+/* BUMBEA SHOP HEADER AND CATEGORY ALIGNMENT */
+body.shop-page .shop-section h1 {
+    text-align: center !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+body.shop-page .categories {
+    display: flex !important;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding-left: 12px !important;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
