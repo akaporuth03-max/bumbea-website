@@ -262,6 +262,18 @@ a {
   font-size: 12px;
 }
 
+.category {
+  background: white;
+  color: var(--deep-pink);
+  border: 1px solid var(--deep-pink);
+  border-radius: 25px;
+  padding: 12px 18px;
+  margin: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
 .category.active,
 .category:hover {
   background: var(--deep-pink);
@@ -692,4 +704,296 @@ footer p {
     letter-spacing: 2px;
     border-radius: 5px;
     z-index: 10;
+}
+/* BUMBEA SHOP PAGE DESIGN */
+
+.shop-page {
+  background: #fff8fb;
+  color: #51414a;
+}
+
+.shop-page h2 {
+  color: #b84f80;
+  font-family: Georgia, serif;
+  margin-bottom: 25px;
+}
+
+.shop-page .categories {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 15px 5px 20px;
+  margin-bottom: 25px;
+  scrollbar-width: none;
+}
+
+.shop-page .categories::-webkit-scrollbar {
+  display: none;
+}
+
+.shop-page .category {
+  flex: 0 0 auto;
+  padding: 11px 20px;
+  border: 1px solid #f1c5d8;
+  border-radius: 30px;
+  background: white;
+  color: #a64d76;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-page .category.active,
+.shop-page .category:hover {
+  background: #d979a5;
+  color: white;
+  border-color: #d979a5;
+}
+
+.shop-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 25px;
+  padding: 15px 0;
+}
+
+.shop-page .product-card {
+  background: white;
+  border-radius: 15px;
+  padding: 12px;
+  box-shadow: 0 4px 18px rgba(190, 105, 145, 0.09);
+}
+
+.shop-page .product-card img {
+  border-radius: 12px;
+  width: 100%;
+  object-fit: cover;
+}
+/* BUMBEA VERTICAL SHOP DESIGN */
+
+.shop-page {
+  background: #fff0f7 !important;
+  color: #594653;
+}
+
+.shop-page .shop-section {
+  background: linear-gradient(135deg, #fff0f7, #e8f7ff);
+  padding: 50px 5%;
+}
+
+.shop-page .shop-section h1 {
+  color: #bd5b8b;
+  margin-bottom: 30px;
+}
+
+.shop-page .categories {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  overflow: visible !important;
+  width: 210px;
+  min-width: 210px;
+  gap: 12px;
+  padding: 18px;
+  background: #f9d9e9;
+  border-radius: 18px;
+  height: fit-content;
+}
+
+.shop-page .category {
+  width: 100%;
+  text-align: left;
+  padding: 13px 15px;
+  border: 1px solid #f0bad3;
+  border-radius: 12px;
+  background: #fffaff;
+  color: #a64d76;
+  font-size: 14px;
+}
+
+.shop-page .category.active,
+.shop-page .category:hover {
+  background: #d66c9d;
+  color: white;
+}
+
+.shop-page .product-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.shop-page .shop-section {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  column-gap: 28px;
+  align-items: start;
+}
+
+.shop-page .shop-section h1 {
+  grid-column: 1 / -1;
+}
+
+.shop-page .product-card {
+  background: white;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 5px 20px rgba(190, 105, 145, 0.12);
+}
+
+@media (max-width: 700px) {
+  .shop-page .shop-section {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-page .categories {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .shop-page .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* =================================
+   BUMBEA CONTACT PAGE
+================================= */
+
+body.contact-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffe1ef, #d9f2ff);
+    color: #493746;
+    min-height: 100vh;
+}
+
+body.contact-page header {
+    background: #ffffff;
+    padding: 25px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 18px rgba(190, 90, 140, 0.12);
+}
+
+body.contact-page header h1 {
+    color: #d94f91;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+body.contact-page nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+body.contact-page nav a {
+    color: #4b7895;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+body.contact-page nav a:hover {
+    color: #d94f91;
+}
+
+body.contact-page main {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 55px 35px;
+    background: #ffffff;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(100, 140, 170, 0.15);
+}
+
+body.contact-page main h2 {
+    color: #d94f91;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+body.contact-page main p {
+    color: #547f9b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    body.contact-page main {
+        margin: 30px 15px;
+        padding: 35px 20px;
+    }
+
+    body.contact-page main h2 {
+        font-size: 32px;
+    }
+
+    body.contact-page header {
+        gap: 18px;
+    }
+}
+/* BUMBEA CONTACT FORM */
+
+body.contact-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    margin-top: 35px;
+}
+
+body.contact-page form label {
+    color: #bd4780;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+body.contact-page form input,
+body.contact-page form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 2px solid #b9e4f5;
+    border-radius: 12px;
+    background: #fafdff;
+    font-size: 16px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+body.contact-page form input:focus,
+body.contact-page form textarea:focus {
+    border-color: #df70a5;
+}
+
+body.contact-page form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+body.contact-page form button {
+    background: linear-gradient(100deg, #df5795, #80cbed);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 17px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+body.contact-page form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(217, 79, 145, 0.2);
 }

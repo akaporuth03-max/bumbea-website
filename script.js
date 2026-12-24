@@ -17,7 +17,7 @@ const products = [
   id: 1,
   name: "Capri Jean",
   price: 8000,
-  category: "capri jeans",
+  category: "capri jean",
   sizes: ["Small", "Medium"],
   colours: {
     Yellow: {
@@ -909,5 +909,42 @@ if (yearElement) {
 // INITIALISE STORE
 // ======================================
 
-displayProducts();
+displayProducts("__none__");
 updateCart();
+
+// SHOP PAGE CATEGORY BUTTONS
+const shopCategories = document.getElementById("shopCategories");
+const isShopPage = window.location.pathname.endsWith("shop.html");
+
+if (shopCategories && isShopPage) {
+  const categories = [
+    ["All Products", "all"],
+    ["Trendings", "trending"],
+    ["Gowns", "gowns"],
+    ["Sets", "sets"],
+    ["Two Piece", "two piece"],
+    ["Jumpsuit", "jumpsuit"],
+    ["Checkers Crop Shirt", "checkers crop shirt"],
+    ["Crop Shirts", "crop shirts"],
+    ["Basic Top", "basic top"],
+    ["Baggy Jeans", "baggy jeans"],
+    ["Jorts", "jorts"],
+    ["Bumshort", "bumshort"],
+    ["Classy Tops", "classy tops"],
+    ["Leggings", "leggings"],
+    ["Capri Jeans", "capri jeans"],
+    ["Capri Pants", "capri pants"],
+    ["Romper", "romper"]
+  ];
+
+  shopCategories.innerHTML = categories.map(([name, value]) =>
+    `<button class="category" data-category="${value}">${name}</button>`
+  ).join("");
+
+  shopCategories.addEventListener("click", event => {
+    const button = event.target.closest("button[data-category]");
+    if (!button) return;
+
+    displayProducts(button.dataset.category);
+  });
+}

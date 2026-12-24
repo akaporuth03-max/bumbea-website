@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bumbea</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+
+    <header>
+        <h1>BUMBEA</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+    <h2>Let's Talk, Pretty! ♡</h2>
+
+    <p>Questions, complaints or enquiries? We're listening.</p>
+
+    <form id="contactForm">
+
+        <label>Your Name</label>
+
+        <input type="text" id="customerName"
+
+               placeholder="Enter your name" required>
+
+        <label>Your Email</label>
+
+        <input type="email" id="customerEmail"
+
+               placeholder="Enter your email" required>
+
+        <label>Your Message</label>
+
+        <textarea id="customerMessage"
+
+                  placeholder="Write your complaint or enquiry..."
+
+                  required></textarea>
+
+        <button type="submit">SEND MESSAGE ♡</button>
+
+    </form>
+
+</main>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("customerName").value;
+
+    const email = document.getElementById("customerEmail").value;
+
+    const message = document.getElementById("customerMessage").value;
+
+    const subject = encodeURIComponent("Bumbea Customer Enquiry");
+
+    const body = encodeURIComponent(
+
+        "Name: " + name +
+
+        "\nEmail: " + email +
+
+        "\n\nMessage:\n" + message
+
+    );
+
+    window.location.href =
+
+        "mailto:bumbea70@gmail.com?subject=" + subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
