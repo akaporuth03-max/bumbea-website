@@ -1050,17 +1050,17 @@ body.contact-page form button:hover {
   }
 }
 
-/* BUMBEA FINAL MOBILE PRODUCT LAYOUT */
+/* BUMBEA MOBILE PRODUCT LAYOUT */
 @media screen and (max-width: 700px) {
-  body .shop-page #productGrid.product-grid {
+  body.shop-page #productGrid.product-grid {
     display: grid !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px !important;
+    gap: 14px !important;
     padding: 10px !important;
     width: 100% !important;
   }
 
-  body .shop-page #productGrid .product-card {
+  body.shop-page #productGrid .product-card {
     width: 100% !important;
     min-width: 0 !important;
     height: auto !important;
@@ -1069,29 +1069,37 @@ body.contact-page form button:hover {
     box-sizing: border-box !important;
   }
 
-  body .shop-page #productGrid .product-card img {
-    display: block !important;
+  body.shop-page #productGrid .product-image {
     width: 100% !important;
     height: 190px !important;
-    aspect-ratio: 1 / 1 !important;
-    object-fit: contain !important;
-    margin: 0 auto 8px !important;
+    overflow: hidden !important;
   }
 
-  body .shop-page #productGrid .product-card h3 {
+  body.shop-page #productGrid .product-card img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+
+  body.shop-page #productGrid .product-info {
+    padding: 5px 0 !important;
+  }
+
+  body.shop-page #productGrid .product-card h3 {
     font-size: 17px !important;
     line-height: 1.25 !important;
-    margin: 6px 0 !important;
+    margin: 5px 0 !important;
   }
 
-  body .shop-page #productGrid .product-card p {
+  body.shop-page #productGrid .product-card p {
     margin: 5px 0 !important;
     line-height: 1.3 !important;
   }
 
-  body .shop-page #productGrid .product-card button {
+  body.shop-page #productGrid .product-card button {
     width: 100% !important;
-    padding: 9px 5px !important;
+    padding: 10px 5px !important;
     font-size: 13px !important;
   }
 }
