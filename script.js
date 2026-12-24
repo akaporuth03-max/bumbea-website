@@ -490,7 +490,7 @@ function displayProducts(category = "all") {
 
     return `
       <article class="product-card">
-a
+
         <div class="product-image">
         ${stock === 0 ? '<span class="sold-out-badge">SOLD OUT</span>' : ''}
           <img
