@@ -1049,3 +1049,34 @@ body.contact-page form button:hover {
         object-fit: contain !important;
     }
 }
+@media screen and (max-width: 700px) {
+    body .shop-page .product-card {
+        padding: 8px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 5px !important;
+    }
+
+    body .shop-page .product-card img {
+        width: 100% !important;
+        height: 190px !important;
+        aspect-ratio: auto !important;
+        object-fit: contain !important;
+        margin: 0 !important;
+    }
+
+    body .shop-page .product-card h3 {
+        margin: 5px 0 !important;
+        line-height: 1.2 !important;
+    }
+
+    body .shop-page .product-card p {
+        margin: 4px 0 !important;
+    }
+
+    body .shop-page .product-card button {
+        margin-top: 5px !important;
+    }
+}
