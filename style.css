@@ -770,112 +770,113 @@ footer p {
   width: 100%;
   object-fit: cover;
 }
-/* BUMBEA VERTICAL SHOP DESIGN */
+/* BUMBEA SHOP DESIGN */
 
 .shop-page {
-  background: #fff0f7 !important;
-  color: #594653;
+    background: #fff0f7 !important;
+    color: #594653;
 }
 
 .shop-page .shop-section {
-  background: linear-gradient(135deg, #fff0f7, #e8f7ff);
-  padding: 50px 5%;
+    background: linear-gradient(135deg, #fff0f7, #f9d9e9);
+    padding: 35px 5%;
 }
 
 .shop-page .shop-section h1 {
-  color: #bd5b8b;
-  margin-bottom: 30px;
+    color: #bd5b8b;
+    margin-bottom: 20px;
 }
 
 .shop-page .categories {
-  display: flex !important;
-  flex-direction: column !important;
-  flex-wrap: nowrap !important;
-  overflow: visible !important;
-  width: 210px;
-  min-width: 210px;
-  gap: 12px;
-  padding: 18px;
-  background: #f9d9e9;
-  border-radius: 18px;
-  height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0 20px;
 }
 
 .shop-page .category {
-  width: 100%;
-  text-align: left;
-  padding: 13px 15px;
-  border: 1px solid #f0bad3;
-  border-radius: 12px;
-  background: #fffaff;
-  color: #a64d76;
-  font-size: 14px;
+    padding: 9px 16px;
+    border: 1px solid #f0bad3;
+    border-radius: 20px;
+    background: white;
+    color: #a64d76;
+    font-size: 14px;
+    cursor: pointer;
 }
 
 .shop-page .category.active,
 .shop-page .category:hover {
-  background: #d66c9d;
-  color: white;
+    background: #d66c9d;
+    color: white;
 }
 
 .shop-page .product-grid {
-  flex: 1;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.shop-page .shop-section {
-  display: grid;
-  grid-template-columns: 210px minmax(0, 1fr);
-  column-gap: 28px;
-  align-items: start;
-}
-
-.shop-page .shop-section h1 {
-  grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
 }
 
 .shop-page .product-card {
-  background: white;
-  border-radius: 16px;
-  padding: 12px;
-  box-shadow: 0 5px 20px rgba(190, 105, 145, 0.12);
+    background: white;
+    border-radius: 14px;
+    padding: 8px;
+    box-shadow: 0 4px 15px rgba(190, 105, 145, 0.12);
+    min-width: 0;
+}
+
+.shop-page .product-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 @media (max-width: 700px) {
-  .shop-page .shop-section {
-    display: block !important;
-}
+    .shop-page .shop-section {
+        display: block !important;
+        padding: 25px 12px;
+    }
 
-.shop-page .categories {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: nowrap !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
-    gap: 8px !important;
-    padding: 10px 0 15px !important;
-    margin-bottom: 15px !important;
-}
+    .shop-page .shop-section h1 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
 
-.shop-page .category {
-    flex: 0 0 auto !important;
-    width: auto !important;
-    min-width: 85px !important;
-    padding: 9px 13px !important;
-    font-size: 12px !important;
-    white-space: nowrap !important;
-    border-radius: 20px !important;
-}
+    .shop-page .categories {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        width: 100% !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        gap: 8px !important;
+        padding: 8px 0 16px !important;
+    }
 
-.shop-page .product-grid {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px !important;
-}
+    .shop-page .category {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        min-width: 0 !important;
+        padding: 8px 13px !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+    }
+
+    .shop-page .product-grid {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 9px !important;
+    }
+
+    .shop-page .product-card {
+        padding: 6px;
+    }
+
+    .shop-page .product-card img {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+    }
 }
 /* =================================
    BUMBEA CONTACT PAGE
