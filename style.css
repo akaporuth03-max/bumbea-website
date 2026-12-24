@@ -1027,3 +1027,20 @@ body.contact-page form button:hover {
         letter-spacing: -1px;
     }
 }
+@media (max-width: 700px) {
+    .shop-page .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+    }
+
+    .shop-page .product-card {
+        padding: 9px !important;
+    }
+
+    .shop-page .product-card img {
+        width: 100% !important;
+        aspect-ratio: 3 / 4 !important;
+        object-fit: contain !important;
+        background: #fff !important;
+    }
+}
