@@ -93,10 +93,42 @@
     </div>
 
     <div id="cartItems"></div>
-    <div class="cart-total" id="cartTotal">Total: ₦0</div>
-    <button class="primary-button" id="checkoutButton">
-      PAY WITH PAYSTACK
-    </button>
+
+<div class="cart-total" id="cartTotal">Total: ₦0</div>
+
+<div class="delivery-details">
+  <h3>Delivery Option (Optional)</h3>
+
+  <label>
+    <input type="radio" name="deliveryOption" value="pickup" checked>
+    Pickup — Free
+  </label>
+
+  <label>
+    <input type="radio" name="deliveryOption" value="delivery">
+    Delivery
+  </label>
+
+  <div id="deliveryFields" style="display:none;">
+    <input type="text" id="deliveryName" placeholder="Full Name">
+    <input type="tel" id="deliveryPhone" placeholder="Phone Number">
+    <input type="text" id="deliveryState" placeholder="State">
+    <input type="text" id="deliveryCity" placeholder="City">
+    <textarea id="deliveryAddress" placeholder="Full Delivery Address"></textarea>
+
+    <p>Port Harcourt delivery: ₦4,000.</p>
+    <p>Outside Port Harcourt: Delivery fee will be confirmed separately.</p>
+
+    <label>
+      <input type="checkbox" id="includeDelivery">
+      Add Port Harcourt delivery fee to my payment (₦4,000)
+    </label>
+  </div>
+</div>
+
+<button class="primary-button" id="checkoutButton">
+  PAY WITH PAYSTACK
+</button>
   </div>
 
   <div class="overlay" id="overlay"></div>
