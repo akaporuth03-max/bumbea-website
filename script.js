@@ -2175,9 +2175,10 @@ document.getElementById("checkoutButton")
             "Content-Type": "application/json"
           },
           body: JSON.stringify({
-            email: email,
-            amount: total
-          })
+  email: email,
+  amount: total,
+  items: cart
+})
         }
       );
 
