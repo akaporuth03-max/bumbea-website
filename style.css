@@ -1138,7 +1138,7 @@ body.shop-page .categories {
   aspect-ratio: 4 / 3 !important;
   background: #ffffff !important;
   overflow: hidden !important;
-  padding: 8px !important;
+  padding: 0 !important;
   box-sizing: border-box !important;
 }
   body.shop-page #productGrid .product-card {
@@ -1157,7 +1157,7 @@ body.shop-page .categories {
   aspect-ratio: 4 / 3 !important;
   background: #ffffff !important;
   overflow: hidden !important;
-  padding: 8px !important;
+  padding: 0 !important;
   box-sizing: border-box !important;
 }
 
@@ -1178,7 +1178,7 @@ body.shop-page .categories {
   body.shop-page #productGrid .product-info h3 {
     font-size: 15px !important;
     line-height: 1.35 !important;
-    margin: 35px 0 7px !important;
+    margin: 5px 0 7px !important;
     font-weight: 600 !important;
     color: #34252d !important;
     min-height: 40px !important;
