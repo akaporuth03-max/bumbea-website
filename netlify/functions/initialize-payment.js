@@ -100,7 +100,7 @@ exports.handler = async (event) => {
           email,
           amount: total * 100,
           currency: "NGN",
-          callback_url: "https://bumbea.name.ng/payment-success.html"
+          callback_url: "https://bumbea.name.ng/"
         })
       }
     );
