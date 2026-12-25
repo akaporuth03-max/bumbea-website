@@ -193,7 +193,7 @@ const products = [
     sizes: ["Small", "Medium"],
     colours: {
         Standard: {
-            stock: 0,
+            stock: 1,
             images: ["Navy Polka Dot Set.jpeg"]
         }
     }
@@ -269,7 +269,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One color": { stock: 1, images: ["my pleasure top.jpeg"] }
+    "One color": { stock: 0, images: ["my pleasure top.jpeg"] }
   }
 },
 {
@@ -279,7 +279,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "Red": { stock: 1, images: ["the best way top.jpeg"] }
+    "Red": { stock: 0, images: ["the best way top.jpeg"] }
   }
 },
 {
@@ -320,11 +320,11 @@ const products = [
     sizes: ["Yellow", "Pink"],
     colours: {
         "Yellow": {
-            stock: 2,
+            stock: 0,
             images: ["yellow bubble pant.jpeg"]
         },
         "Pink": {
-            stock: 1,
+            stock: 0,
             images: ["pink bubble pant.jpeg"]
         }
     }
@@ -379,7 +379,7 @@ const products = [
     sizes: ["Large"],
     colours: {
         "Black": {
-            stock: 0,
+            stock: 1,
             images: ["black baggy jean.jpeg"]
         }
     }
