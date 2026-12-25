@@ -9,7 +9,10 @@ exports.handler = async (event) => {
   try {
     const { email, items } = JSON.parse(event.body || "{}");
 
-    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (
+      !email ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+    ) {
       return {
         statusCode: 400,
         body: JSON.stringify({ message: "A valid email is required." })
@@ -23,18 +26,41 @@ exports.handler = async (event) => {
       };
     }
 
+    // Official Bumbea prices, matched to product IDs.
     const prices = {
-      1: 8000,
-      2: 12000,
-      3: 5500,
-      4: 5000,
-      5: 8000,
-      6: 7000,
-      7: 7500,
-      8: 6500,
-      9: 8000,
-      10: 12000,
-      11: 11000
+      1: 8000, 2: 12000, 3: 6000, 4: 4800, 5: 8000,
+      6: 7000, 7: 8000, 8: 6500, 9: 8000, 10: 12000,
+      11: 12000, 12: 12000, 13: 13000, 14: 8500, 15: 8500,
+      16: 8000, 17: 6500, 18: 6500, 19: 9000, 20: 9000,
+      21: 9000, 22: 8000, 23: 10000, 24: 12000, 25: 6000,
+      26: 10000, 27: 10000, 28: 9500, 29: 8000, 30: 10000,
+      31: 28500, 32: 35000, 33: 23500, 34: 24500, 35: 19500,
+      36: 20500, 37: 24500, 38: 27500, 39: 12000, 40: 26500,
+      41: 23500, 42: 23500, 43: 23500, 44: 23500, 45: 23500,
+      46: 13500, 47: 21500, 48: 23500, 49: 23500, 50: 33500,
+      51: 25500, 52: 23500, 53: 27500, 54: 22500, 55: 24500,
+      56: 22500, 57: 22500, 58: 17500, 59: 25500, 60: 12500,
+      61: 21500, 62: 23500, 63: 20500, 64: 23500, 65: 21500,
+      66: 26500, 67: 9500, 68: 21500, 69: 28500, 70: 21500,
+      71: 21500, 72: 23500, 73: 24500, 74: 28500, 75: 25500,
+      76: 23500, 77: 23500, 78: 28500, 79: 26500, 80: 27500,
+      81: 28500, 82: 8500, 83: 8500, 84: 10500, 85: 13500,
+      86: 15000, 87: 12500, 88: 12500, 89: 11500, 90: 9500,
+      91: 12500, 92: 10500, 93: 23500, 94: 23500, 95: 22500,
+      96: 21500, 97: 26500, 98: 19500, 99: 10000, 100: 10000,
+      101: 10000, 102: 10000, 103: 10000, 104: 23500,
+      105: 22500, 106: 23500, 107: 22500, 108: 21500,
+      109: 25500, 110: 28500, 111: 23500, 112: 22500,
+      113: 30500, 114: 21500, 115: 18500, 116: 18500,
+      117: 18500, 118: 18500, 119: 18500, 120: 18500,
+      121: 18500, 122: 18500, 123: 18500, 124: 18500,
+      125: 18500, 126: 18500, 127: 18500, 128: 18500,
+      129: 18500, 130: 24500, 131: 23500, 132: 24500,
+      133: 23500, 134: 21500, 135: 20500, 136: 12500,
+      137: 10500, 138: 8500, 139: 10500, 140: 10500,
+      141: 25500, 142: 23500, 143: 21500, 144: 26500,
+      145: 23500, 146: 13500, 147: 21500, 148: 21500,
+      149: 27500, 150: 24500, 151: 27500
     };
 
     let total = 0;
@@ -43,7 +69,12 @@ exports.handler = async (event) => {
       const price = prices[item.id];
       const quantity = Number(item.quantity);
 
-      if (!price || !Number.isInteger(quantity) || quantity < 1 || quantity > 20) {
+      if (
+        !price ||
+        !Number.isInteger(quantity) ||
+        quantity < 1 ||
+        quantity > 20
+      ) {
         return {
           statusCode: 400,
           body: JSON.stringify({ message: "Invalid cart item." })
@@ -51,6 +82,10 @@ exports.handler = async (event) => {
       }
 
       total += price * quantity;
+    }
+
+    if (!process.env.PAYSTACK_SECRET_KEY) {
+      throw new Error("Paystack secret key is not configured.");
     }
 
     const response = await fetch(
@@ -65,7 +100,7 @@ exports.handler = async (event) => {
           email,
           amount: total * 100,
           currency: "NGN",
-          callback_url: "https://bumbea.name.ng/"
+          callback_url: "https://bumbea.name.ng/payment-success.html"
         })
       }
     );
@@ -84,15 +119,16 @@ exports.handler = async (event) => {
     return {
       statusCode: 200,
       body: JSON.stringify({
-        authorization_url: result.data.authorization_url,
-        reference: result.data.reference
+        data: result.data
       })
     };
 
   } catch (error) {
     return {
       statusCode: 500,
-      body: JSON.stringify({ message: "Payment could not be started." })
+      body: JSON.stringify({
+        message: error.message || "Payment could not be started."
+      })
     };
   }
 };
