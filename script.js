@@ -20,10 +20,7 @@ const products = [
   category: "capri jean",
   sizes: ["Small", "Medium"],
   colours: {
-    Yellow: {
-      stock: 1,
-      images: ["yellow capri jean.jpeg"]
-    },
+    
     Red: {
       stock: 2,
       images: ["red capri jean.jpeg"]
@@ -49,7 +46,6 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      Yellow: { stock: 0, images: ["checkers combo 5.jpeg"] },
       Green: { stock: 1, images: ["checkers combo 3.jpeg" ] },
       Pink: { stock: 1, images: ["checkers combo 1.jpeg"] },
       White: { stock: 1, images: ["checkers combo 2.jpeg"] },
@@ -64,7 +60,6 @@ const products = [
     category: "checkers",
     sizes: ["Small", "Medium"],
     colours: {
-      Yellow: { stock: 0, images: ["checkers top 5.jpeg"] },
       Green: { stock: 2, images: ["checkers top 3.jpeg"] },
       Red: { stock: 0, images: ["checkers top 4.jpeg"] },
       Purple: { stock: 0, images: ["checkers top 2.jpeg"] },
@@ -763,7 +758,7 @@ id: 30,
   id: 60,
   name: "Script Tee",
   price: 12500,
-  category: "basic tops",
+  category: "basic top",
   sizes: ["Small", "Medium", "Large"],
   colours: {
     Pink: { stock: 999, images: ["script tee.jpeg"] },
@@ -988,6 +983,190 @@ id: 30,
   sizes: ["Small", "Medium", "Large"],
   colours: {
     "One Colour": { stock: 999, images: ["peplum dress.jpeg"] }
+  }
+},
+{
+  id: 82,
+  name: "Mui Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One Size"],
+  colours: {
+    Pink: { stock: 999, images: ["mui top.jpeg"] },
+    Blue: { stock: 999, images: ["mui top.jpeg"] },
+    Brown: { stock: 999, images: ["mui top.jpeg"] },
+    Black: { stock: 999, images: ["mui top.jpeg"] },
+    Red: { stock: 999, images: ["mui top.jpeg"] },
+    White: { stock: 999, images: ["mui top.jpeg"] },
+    Burgundy: { stock: 999, images: ["mui top.jpeg"] },
+    Green: { stock: 999, images: ["mui top.jpeg"] }
+  }
+},
+{
+  id: 83,
+  name: "Basic Top",
+  price: 8500,
+  category: "basic top",
+  sizes: ["One Size"],
+  colours: {
+    "One Colour": { stock: 999, images: ["basic top.jpeg"] }
+  }
+},
+{
+  id: 84,
+  name: "Dreamsy Top",
+  price: 10500,
+  category: "classy tops",
+  sizes: ["One Size"],
+  colours: {
+    "One Colour": { stock: 999, images: ["dreamsy top.jpeg"] }
+  }
+},
+{
+  id: 85,
+  name: "Collar Gown",
+  price: 13500,
+  category: "gowns",
+  sizes: ["One Size"],
+  colours: {
+    "One Colour": { stock: 999, images: ["collar gown.jpeg"] }
+  }
+},
+{
+  id: 86,
+  name: "Jort",
+  price: 15000,
+  category: "jorts",
+  sizes: ["Small", "Medium", "Large", "Extra Large"],
+  colours: {
+    "One Colour": { stock: 5, images: ["jort.jpeg"] }
+  }
+},
+{
+  id: 87,
+  name: "Animal Skin Capri",
+  price: 12500,
+  category: "capri pants",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 3, images: ["animal skin capri.jpeg"] }
+  }
+},
+{
+  id: 88,
+  name: "Black Capri",
+  price: 12500,
+  category: "capri pants",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 3, images: ["black capri.jpeg"] }
+  }
+},
+{
+  id: 89,
+  name: "Stripe Gown",
+  price: 11500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 3, images: ["stripe gown.jpeg"] }
+  }
+},
+{
+  id: 90,
+  name: "Flower Top 2",
+  price: 9500,
+  category: "basic top",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 3, images: ["flower top 2.jpeg"] }
+  }
+},
+{
+  id: 91,
+  name: "Leggings",
+  price: 12500,
+  category: "leggings",
+  sizes: ["XXL", "2XL", "3XL", "4XL", "5XL"],
+  colours: {
+    Red: { stock: 3, images: ["leggings.jpeg"] },
+    Black: { stock: 3, images: ["leggings.jpeg"] }
+  }
+},
+{
+  id: 92,
+  name: "Rope Top",
+  price: 10500,
+  category: "classy tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    White: { stock: 3, images: ["rope top.jpeg"] },
+    Brown: { stock: 3, images: ["rope top.jpeg"] }
+  }
+},
+{
+  id: 93,
+  name: "Orange Gown",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Free Size"],
+  colours: {
+    Orange: { stock: 999, images: ["orange gown.jpeg"] }
+  }
+},
+{
+  id: 94,
+  name: "Flare Gown",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Medium", "Large", "XL"],
+  colours: {
+    "One Colour": { stock: 3, images: ["flare gown.jpeg"] }
+  }
+},
+{
+  id: 95,
+  name: "Classy Romper",
+  price: 22500,
+  category: "romper",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    White: { stock: 999, images: ["classy romper.jpeg"] },
+    Yellow: { stock: 999, images: ["classy romper.jpeg"] },
+    Burgundy: { stock: 999, images: ["classy romper.jpeg"] },
+    Pink: { stock: 999, images: ["classy romper.jpeg"] }
+  }
+},
+{
+  id: 96,
+  name: "Stone Gown",
+  price: 21500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    White: { stock: 999, images: ["stone gown.jpeg"] },
+    Black: { stock: 999, images: ["stone gown.jpeg"] },
+    Burgundy: { stock: 999, images: ["stone gown.jpeg"] }
+  }
+},
+{
+  id: 97,
+  name: "Two Piece",
+  price: 26500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 3, images: ["two piece.jpeg"] }
+  }
+},
+{
+  id: 98,
+  name: "Animal Skin Romper",
+  price: 19500,
+  category: "romper",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 3, images: ["animal skin romper.jpeg"] }
   }
 },
 ];
