@@ -193,7 +193,7 @@ const products = [
     sizes: ["Small", "Medium"],
     colours: {
         Standard: {
-            stock: 1,
+            stock: 0,
             images: ["Navy Polka Dot Set.jpeg"]
         }
     }
@@ -269,7 +269,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One color": { stock: 0, images: ["my pleasure top.jpeg"] }
+    "One color": { stock: 1, images: ["my pleasure top.jpeg"] }
   }
 },
 {
@@ -279,7 +279,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "Red": { stock: 0, images: ["the best way top.jpeg"] }
+    "Red": { stock: 1, images: ["the best way top.jpeg"] }
   }
 },
 {
@@ -320,11 +320,11 @@ const products = [
     sizes: ["Yellow", "Pink"],
     colours: {
         "Yellow": {
-            stock: 0,
+            stock: 2,
             images: ["yellow bubble pant.jpeg"]
         },
         "Pink": {
-            stock: 0,
+            stock: 1,
             images: ["pink bubble pant.jpeg"]
         }
     }
@@ -379,7 +379,7 @@ const products = [
     sizes: ["Large"],
     colours: {
         "Black": {
-            stock: 1,
+            stock: 0,
             images: ["black baggy jean.jpeg"]
         }
     }
@@ -1167,6 +1167,595 @@ id: 30,
   sizes: ["Small", "Medium", "Large"],
   colours: {
     "One Colour": { stock: 3, images: ["animal skin romper.jpeg"] }
+  }
+},
+{
+    id: 99,
+    name: "Black Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["XL"],
+    colours: {
+        "Black": {
+            stock: 1,
+            images: ["black baggy jeans.jpeg"]
+        }
+    }
+},
+{
+    id: 100,
+    name: "Light Blue Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["L"],
+    colours: {
+        "Light Blue": {
+            stock: 1,
+            images: ["light blue baggy jeans.jpeg"]
+        }
+    }
+},
+{
+    id: 101,
+    name: "Distressed Light Blue Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["XL"],
+    colours: {
+        "Light Blue": {
+            stock: 1,
+            images: ["distressed light blue baggy jean.jpeg"]
+        }
+    }
+},
+{
+    id: 102,
+    name: "Dark Blue Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["S"],
+    colours: {
+        "Dark Blue": {
+            stock: 1,
+            images: ["dark blue baggy jean.jpeg"]
+        }
+    }
+},
+{
+    id: 103,
+    name: "Distressed Dark Blue Baggy Jean",
+    price: 10000,
+    category: "baggy jean",
+    sizes: ["L"],
+    colours: {
+        "Dark Blue": {
+            stock: 1,
+            images: ["distressed dark blue baggy jean.jpeg"]
+        }
+    }
+},
+{
+  id: 104,
+  name: "Blue Swirl Jumpsuit",
+  price: 23500,
+  category: "jumpsuit",
+  sizes: ["One Size"],
+  colours: {
+    "Default": { stock: 999, images: ["blue swirl jumpsuit.jpeg"] }
+  }
+},
+{
+  id: 105,
+  name: "Ruffle Elegance",
+  price: 22500,
+  category: "gowns",
+  sizes: ["M", "L"],
+  colours: {
+    "Black": { stock: 999, images: ["ruffle elegance 1.jpeg"] },
+    "White": { stock: 999, images: ["ruffle elegance 2.jpeg"] },
+    "Red": { stock: 999, images: ["ruffle elegance 3.jpeg"] }
+  }
+},
+{
+  id: 106,
+  name: "Ivory Grace",
+  price: 23500,
+  category: "gowns",
+  sizes: ["M", "L"],
+  colours: {
+    "Black": { stock: 999, images: ["ivory grace.jpeg"] },
+    "White": { stock: 999, images: ["ivory grace.jpeg"] },
+    "Red": { stock: 999, images: ["ivory grace.jpeg"] },
+    "Orange": { stock: 999, images: ["ivory grace.jpeg"] },
+    "Yellow": { stock: 999, images: ["ivory grace.jpeg"] }
+  }
+},
+{
+  id: 107,
+  name: "Scarlet Bloom",
+  price: 22500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["scarlet bloom.jpeg"] }
+  }
+},
+{
+  id: 108,
+  name: "Midnight Chic",
+  price: 21500,
+  category: "jumpsuit",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Black": { stock: 999, images: ["midnight chic.jpeg"] },
+    "Brown": { stock: 999, images: ["midnight chic.jpeg"] }
+  }
+},
+{
+  id: 109,
+  name: "Royale Maxi",
+  price: 25500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Brown": { stock: 999, images: ["royale maxi.jpeg"] },
+    "White": { stock: 999, images: ["royale maxi.jpeg"] },
+    "Burgundy": { stock: 999, images: ["royale maxi.jpeg"] }
+  }
+},
+{
+  id: 110,
+  name: "Sassy Flare",
+  price: 28500,
+  category: "gowns",
+  sizes: ["M", "L", "XL"],
+  colours: {
+    "White": { stock: 999, images: ["sassy flare.jpeg"] },
+    "Pink": { stock: 999, images: ["sassy flare.jpeg"] },
+    "Red": { stock: 999, images: ["sassy flare.jpeg"] }
+  }
+},
+{
+  id: 111,
+  name: "Cocoa Doll",
+  price: 23500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["cocoa doll.jpeg"] }
+  }
+},
+{
+  id: 112,
+  name: "Scarlet Desire",
+  price: 22500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Red": { stock: 999, images: ["scarlet desire 1.jpeg"] },
+    "Black": { stock: 999, images: ["scarlet desire 2.jpeg"] }
+  }
+},
+{
+  id: 113,
+  name: "Brooklyn Set",
+  price: 30500,
+  category: "two piece",
+  sizes: ["M", "L", "XL"],
+  colours: {
+    "Brown": { stock: 999, images: ["brooklyn set.jpeg"] },
+    "Ash": { stock: 999, images: ["brooklyn set.jpeg"] }
+  }
+},
+{
+  id: 114,
+  name: "Heartbeat Jacket",
+  price: 21500,
+  category: "shirts",
+  sizes: ["One Size"],
+  colours: {
+    "Default": { stock: 999, images: ["heartbeat jacket.jpeg"] }
+  }
+},
+{
+  id: 115,
+  name: "Classic Polo",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "White": { stock: 999, images: ["classic polo 1.jpeg"] },
+    "Black": { stock: 999, images: ["classic polo 2.jpeg"] }
+  }
+},
+{
+  id: 116,
+  name: "Mint Polo",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Mint": { stock: 999, images: ["mint polo.jpeg"] },
+    "White": { stock: 999, images: ["mint polo.jpeg"] },
+    "Black": { stock: 999, images: ["mint polo.jpeg"] }
+  }
+},
+{
+  id: 117,
+  name: "Urban Zip",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Black": { stock: 999, images: ["urban zip.jpeg"] },
+    "Cream": { stock: 999, images: ["urban zip.jpeg"] }
+  }
+},
+{
+  id: 118,
+  name: "Striped Classic",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Default": { stock: 999, images: ["striped classic.jpeg"] }
+  }
+},
+{
+  id: 119,
+  name: "Pink Luxe",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Default": { stock: 999, images: ["pink luxe.jpeg"] }
+  }
+},
+{
+  id: 120,
+  name: "Royal Polo",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Default": { stock: 999, images: ["royal polo.jpeg"] }
+  }
+},
+{
+  id: 121,
+  name: "Signature Chic",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Default": { stock: 999, images: ["signature chic.jpeg"] }
+  }
+},
+{
+  id: 122,
+  name: "Gold Accent",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "White": { stock: 999, images: ["gold accent.jpeg"] },
+    "Black": { stock: 999, images: ["gold accent.jpeg"] }
+  }
+},
+{
+  id: 123,
+  name: "Blush Street",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Pink": { stock: 999, images: ["blush street.jpeg"] },
+    "Black": { stock: 999, images: ["blush street.jpeg"] },
+    "White": { stock: 999, images: ["blush street.jpeg"] }
+  }
+},
+{
+  id: 124,
+  name: "Champagne Luxe",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Brown": { stock: 999, images: ["champagne luxe.jpeg"] },
+    "Black": { stock: 999, images: ["champagne luxe.jpeg"] }
+  }
+},
+{
+  id: 125,
+  name: "Mountain Print",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Brown": { stock: 999, images: ["mountain print.jpeg"] },
+    "Mint": { stock: 999, images: ["mountain print.jpeg"] }
+  }
+},
+{
+  id: 126,
+  name: "Silver Charm",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Default": { stock: 999, images: ["silver charm.jpeg"] }
+  }
+},
+{
+  id: 127,
+  name: "Floral Bloom",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Green": { stock: 999, images: ["floral bloom.jpeg"] },
+    "White": { stock: 999, images: ["floral bloom 2.jpeg"] }
+  }
+},
+{
+  id: 128,
+  name: "Garden Bloom",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "White": { stock: 999, images: ["garden bloom 1.jpeg"] },
+    "Brown": { stock: 999, images: ["garden bloom 2.jpeg"] }
+  }
+},
+{
+  id: 129,
+  name: "Peace Stripe",
+  price: 18500,
+  category: "shirts",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    "Sky Blue": { stock: 999, images: ["peace stripe 1.jpeg"] },
+    "Brown": { stock: 999, images: ["peace stripe 2.jpeg"] },
+    "Green": { stock: 999, images: ["peace stripe 3.jpeg"] }
+  }
+},
+{
+  id: 130,
+  name: "Elegance Dress",
+  price: 24500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Yellow": { stock: 999, images: ["Elegance dress 1.jpeg"] },
+    "Red": { stock: 999, images: ["Elegance dress 2.jpeg"] }
+  }
+},
+{
+  id: 131,
+  name: "Polka Chic",
+  price: 23500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["polka chic.jpeg"] }
+  }
+},
+{
+  id: 132,
+  name: "Burgundy Belle",
+  price: 24500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["burgundy belle.jpeg"] }
+  }
+},
+{
+  id: 133,
+  name: "Shell Blossom",
+  price: 23500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["shell blossom.jpeg"] }
+  }
+},
+{
+  id: 134,
+  name: "Pink Princess",
+  price: 21500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["pink princess.jpeg"] }
+  }
+},
+{
+  id: 135,
+  name: "Lounge Luxe",
+  price: 20500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["lounge luxe.jpeg"] }
+  }
+},
+{
+  id: 136,
+  name: "Preppy Stripes",
+  price: 12500,
+  category: "classy tops",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["preppy stripes.jpeg"] }
+  }
+},
+{
+  id: 137,
+  name: "Leopard Chic",
+  price: 10500,
+  category: "classy tops",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Brown": { stock: 999, images: ["leopard chic.jpeg"] },
+    "Green": { stock: 999, images: ["leopard chic.jpeg"] },
+    "Blue": { stock: 999, images: ["leopard chic.jpeg"] }
+  }
+},
+{
+  id: 138,
+  name: "Sunshine Basic",
+  price: 8500,
+  category: "basic top",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Yellow": { stock: 999, images: ["sunshine basic.jpeg"] },
+    "Black": { stock: 999, images: ["sunshine basic.jpeg"] },
+    "White": { stock: 999, images: ["sunshine basic.jpeg"] },
+    "Pink": { stock: 999, images: ["sunshine basic.jpeg"] }
+  }
+},
+{
+  id: 139,
+  name: "Lace Allure",
+  price: 10500,
+  category: "basic top",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Yellow": { stock: 999, images: ["lace allure.jpeg"] },
+    "White": { stock: 999, images: ["lace allure.jpeg"] },
+    "Pink": { stock: 999, images: ["lace allure.jpeg"] },
+    "Black": { stock: 999, images: ["lace allure.jpeg"] }
+  }
+},
+{
+  id: 140,
+  name: "Cherry Stripes",
+  price: 10500,
+  category: "basic top",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["cherry stripes.jpeg"] }
+  }
+},
+{
+  id: 141,
+  name: "Fuzzy Twins",
+  price: 25500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Black": { stock: 999, images: ["fuzzy twins.jpeg"] },
+    "Brown": { stock: 999, images: ["fuzzy twins.jpeg"] }
+  }
+},
+{
+  id: 142,
+  name: "Midnight Fringe",
+  price: 23500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["midnight fringe.jpeg"] }
+  }
+},
+{
+  id: 143,
+  name: "Goddess Top",
+  price: 21500,
+  category: "classy tops",
+  sizes: ["S", "M", "L"],
+  colours: {
+   "Red": { stock: 999, images: ["Goddess top 1.jpeg"] },
+    "Cream": { stock: 999, images: ["Goddess top 2.jpeg"] },
+    "Blue": { stock: 999, images: ["Goddess top 3.jpeg"] }
+  }
+},
+{
+  id: 144,
+  name: "Aqua Elegance",
+  price: 26500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+   "Brown": { stock: 999, images: ["Aqua Elegance 1.jpeg"] },
+    "Burgundy": { stock: 999, images: ["Aqua Elegance 2.jpeg"] },
+    "White": { stock: 999, images: ["Aqua Elegance 3.jpeg"] }
+  }
+},
+{
+  id: 145,
+  name: "Mocha Class",
+  price: 23500,
+  category: "jumpsuit",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["mocha class.jpeg"] }
+  }
+},
+{
+  id: 146,
+  name: "Jort Joggers",
+  price: 13500,
+  category: "jorts",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Black": { stock: 999, images: ["jort joggers 1.jpeg"] },
+    "Ash": { stock: 999, images: ["jort joggers 3.jpeg"] },
+    "Pink": { stock: 999, images: ["jort joggers 2.jpeg"] },
+    "Red": { stock: 999, images: ["jort joggers 4.jpeg"] }
+  }
+},
+{
+  id: 147,
+  name: "Pink Romance",
+  price: 21500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["pink romance.jpeg"] }
+  }
+},
+{
+  id: 148,
+  name: "Floral Fantasy",
+  price: 21500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["floral fantasy.jpeg"] }
+  }
+},
+{
+  id: 149,
+  name: "Mocha Stripes",
+  price: 27500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["mocha stripes.jpeg"] }
+  }
+},
+{
+  id: 150,
+  name: "Floral Elegance",
+  price: 24500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Default": { stock: 999, images: ["floral elegance.jpeg"] }
+  }
+},
+{
+  id: 151,
+  name: "Pleated Glamour",
+  price: 27500,
+  category: "gowns",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "Brown": { stock: 999, images: ["pleated glamour.jpeg"] },
+    "Burgundy": { stock: 999, images: ["pleated glamour.jpeg"] }
   }
 },
 ];
