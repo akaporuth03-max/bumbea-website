@@ -1132,15 +1132,15 @@ body.shop-page .categories {
 
 @media (max-width: 600px) {
 
-  body.shop-page #productGrid {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px !important;
-    padding: 12px !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
+  body.shop-page #productGrid .product-image {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 4 / 3 !important;
+  background: #ffffff !important;
+  overflow: hidden !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+}
   body.shop-page #productGrid .product-card {
     width: 100% !important;
     min-width: 0 !important;
@@ -1152,21 +1152,24 @@ body.shop-page .categories {
   }
 
   body.shop-page #productGrid .product-image {
-    height: 250px !important;
-    width: 100% !important;
-    background: #ffffff !important;
-    overflow: hidden !important;
-    padding: 0 !important;
-  }
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 4 / 3 !important;
+  background: #ffffff !important;
+  overflow: hidden !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+}
 
-  body.shop-page #productGrid .product-image img {
+ body.shop-page #productGrid .product-image img {
     width: 100% !important;
     height: 100% !important;
-    object-fit: cover !important;
+    object-fit: contain !important;
     object-position: center !important;
+    transform: scale(1.22) !important;
+    transform-origin: center center !important;
     display: block !important;
-  }
-
+}
   body.shop-page #productGrid .product-info {
     padding: 12px 10px !important;
     text-align: left !important;
@@ -1175,7 +1178,7 @@ body.shop-page .categories {
   body.shop-page #productGrid .product-info h3 {
     font-size: 15px !important;
     line-height: 1.35 !important;
-    margin: 0 0 7px !important;
+    margin: 35px 0 7px !important;
     font-weight: 600 !important;
     color: #34252d !important;
     min-height: 40px !important;
@@ -1200,5 +1203,25 @@ body.shop-page .categories {
     font-size: 12px !important;
     border-radius: 6px !important;
     letter-spacing: 0.3px !important;
+  }
+}
+/* MOBILE HEADER REFINEMENT */
+
+@media (max-width: 600px) {
+  body.shop-page .header {
+    padding: 18px 5% !important;
+    gap: 12px !important;
+  }
+
+  body.shop-page .navigation {
+    gap: 18px !important;
+    align-items: center !important;
+  }
+
+  body.shop-page .cart-button {
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+    border-radius: 20px !important;
+    min-height: 40px !important;
   }
 }
