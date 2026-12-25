@@ -2146,9 +2146,22 @@ document.querySelectorAll(".category").forEach(button => {
 // WHATSAPP CHECKOUT
 // ======================================
 
+// Show or hide delivery fields
+document.querySelectorAll('input[name="deliveryOption"]').forEach(option => {
+  option.addEventListener("change", () => {
+    const deliveryFields = document.getElementById("deliveryFields");
+    if (deliveryFields) {
+      deliveryFields.style.display =
+        document.querySelector('input[name="deliveryOption"]:checked')?.value === "delivery"
+          ? "block"
+          : "none";
+    }
+  });
+});
+
+// Paystack checkout
 document.getElementById("checkoutButton")
   ?.addEventListener("click", async () => {
-
     if (!cart.length) {
       alert("Your shopping bag is empty!");
       return;
@@ -2156,15 +2169,65 @@ document.getElementById("checkoutButton")
 
     const email = prompt("Please enter your email address:");
 
-    if (!email || !email.includes("@")) {
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       alert("Please enter a valid email address.");
       return;
+    }
+
+    const deliveryOption =
+      document.querySelector('input[name="deliveryOption"]:checked')?.value || "pickup";
+
+    let deliveryDetails = {
+      method: "pickup",
+      name: "",
+      phone: "",
+      state: "",
+      city: "",
+      address: "",
+      deliveryFee: 0
+    };
+
+    if (deliveryOption === "delivery") {
+      const name = document.getElementById("deliveryName").value.trim();
+      const phone = document.getElementById("deliveryPhone").value.trim();
+      const state = document.getElementById("deliveryState").value.trim();
+      const city = document.getElementById("deliveryCity").value.trim();
+      const address = document.getElementById("deliveryAddress").value.trim();
+
+      if (!name || !phone || !state || !city || !address) {
+        alert("Please complete your delivery details.");
+        return;
+      }
+
+      const includeDelivery =
+        document.getElementById("includeDelivery").checked;
+
+      const isPortHarcourt =
+        state.toLowerCase().includes("rivers") &&
+        city.toLowerCase().includes("port harcourt");
+
+      if (includeDelivery && !isPortHarcourt) {
+        alert("The ₦4,000 delivery option is only for Port Harcourt.");
+        return;
+      }
+
+      deliveryDetails = {
+        method: "delivery",
+        name,
+        phone,
+        state,
+        city,
+        address,
+        deliveryFee: includeDelivery ? 4000 : 0
+      };
     }
 
     const total = cart.reduce(
       (sum, item) => sum + item.price * item.quantity,
       0
     );
+
+    const amountToPay = total + deliveryDetails.deliveryFee;
 
     try {
       const response = await fetch(
@@ -2175,10 +2238,11 @@ document.getElementById("checkoutButton")
             "Content-Type": "application/json"
           },
           body: JSON.stringify({
-  email: email,
-  amount: total,
-  items: cart
-})
+            email,
+            amount: amountToPay,
+            items: cart,
+            delivery: deliveryDetails
+          })
         }
       );
 
