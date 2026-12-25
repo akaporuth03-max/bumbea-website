@@ -2147,36 +2147,53 @@ document.querySelectorAll(".category").forEach(button => {
 // ======================================
 
 document.getElementById("checkoutButton")
-  ?.addEventListener("click", () => {
+  ?.addEventListener("click", async () => {
 
     if (!cart.length) {
       alert("Your shopping bag is empty!");
       return;
     }
 
-    let message = "Hello Bumbea! I want to place an order:\n\n";
+    const email = prompt("Please enter your email address:");
 
-    cart.forEach(item => {
-      message +=
-        `${item.name}\n` +
-        `Colour: ${item.colour}\n` +
-        `Size: ${item.size}\n` +
-        `Quantity: ${item.quantity}\n` +
-        `Price: ${formatPrice(item.price * item.quantity)}\n\n`;
-    });
+    if (!email || !email.includes("@")) {
+      alert("Please enter a valid email address.");
+      return;
+    }
 
     const total = cart.reduce(
-      (sum, item) => sum + item.price * item.quantity, 0
+      (sum, item) => sum + item.price * item.quantity,
+      0
     );
 
-    message += `Total: ${formatPrice(total)}\n\n`;
-    message += "Please guide me on payment and delivery.";
+    try {
+      const response = await fetch(
+        "/.netlify/functions/initialize-payment",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            email: email,
+            amount: total
+          })
+        }
+      );
 
-   window.open(
-    `https://wa.me/2349040041973?text=${encodeURIComponent(message)}`,
-    "_blank"
-);
-});
+      const result = await response.json();
+
+      if (!response.ok || !result.data?.authorization_url) {
+        throw new Error(result.message || "Payment could not be started.");
+      }
+
+      window.location.href = result.data.authorization_url;
+
+    } catch (error) {
+      alert(error.message || "Unable to connect to Paystack. Please try again.");
+    }
+  });
+   
   
 
 // ======================================
