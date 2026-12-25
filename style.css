@@ -83,11 +83,16 @@ a {
 }
 
 .cart-button {
-  background: var(--light-pink);
-  border: 1px solid var(--pink);
-  border-radius: 30px;
-  padding: 12px 20px;
+  background: #fff5f9;
+  color: #c94f82;
+  border: 1px solid #e8b6ca;
+  border-radius: 12px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  margin: 0;
 }
 
 .hero {
@@ -508,7 +513,7 @@ footer p {
 
   .navigation {
     order: 3;
-    width: 100%;
+    width: auto;
     justify-content: center;
     gap: 20px;
     font-size: 12px;
@@ -1122,4 +1127,78 @@ body.shop-page .categories {
     padding-left: 12px !important;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
+}
+/* BUMBEA — PREMIUM MOBILE SHOP DESIGN */
+
+@media (max-width: 600px) {
+
+  body.shop-page #productGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    padding: 12px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  body.shop-page #productGrid .product-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    background: #ffffff !important;
+    border-radius: 14px !important;
+    overflow: hidden !important;
+    box-shadow: 0 3px 14px rgba(80, 30, 55, 0.08) !important;
+    border: 1px solid #f3e5eb !important;
+  }
+
+  body.shop-page #productGrid .product-image {
+    height: 250px !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+  }
+
+  body.shop-page #productGrid .product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+
+  body.shop-page #productGrid .product-info {
+    padding: 12px 10px !important;
+    text-align: left !important;
+  }
+
+  body.shop-page #productGrid .product-info h3 {
+    font-size: 15px !important;
+    line-height: 1.35 !important;
+    margin: 0 0 7px !important;
+    font-weight: 600 !important;
+    color: #34252d !important;
+    min-height: 40px !important;
+  }
+
+  body.shop-page #productGrid .product-price {
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    color: #c94f82 !important;
+    margin: 5px 0 !important;
+  }
+
+  body.shop-page #productGrid .product-info p:not(.product-price) {
+    font-size: 12px !important;
+    color: #777 !important;
+    margin: 6px 0 10px !important;
+  }
+
+  body.shop-page #productGrid .add-button {
+    width: 100% !important;
+    padding: 11px 5px !important;
+    font-size: 12px !important;
+    border-radius: 6px !important;
+    letter-spacing: 0.3px !important;
+  }
 }
