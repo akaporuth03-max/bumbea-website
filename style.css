@@ -1225,3 +1225,96 @@ body.shop-page .categories {
     min-height: 40px !important;
   }
 }
+/* BUMBEA MOBILE DELIVERY DESIGN */
+.delivery-details {
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff0f7;
+  border: 2px solid #f3a8ce;
+  border-radius: 15px;
+  padding: 14px;
+  margin: 14px 0;
+  color: #652044;
+}
+
+.delivery-details h3 {
+  color: #d63384;
+  font-size: 18px;
+  font-weight: 900;
+  margin: 0 0 12px;
+}
+
+.delivery-details label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #fff;
+  border: 2px solid #a9ddf5;
+  border-radius: 11px;
+  padding: 11px;
+  margin: 8px 0;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.delivery-details input[type="radio"],
+.delivery-details input[type="checkbox"] {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  accent-color: #e7549b;
+}
+
+.delivery-details input[type="text"],
+.delivery-details input[type="tel"],
+.delivery-details textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px solid #a9ddf5;
+  border-radius: 10px;
+  background: #fff;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.delivery-details input:focus,
+.delivery-details textarea:focus {
+  outline: none;
+  border-color: #e7549b;
+}
+
+.delivery-details textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+
+.delivery-details p {
+  color: #267da8;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+@media (max-width: 480px) {
+  .delivery-details {
+    padding: 12px;
+    border-radius: 13px;
+  }
+
+  .delivery-details h3 {
+    font-size: 17px;
+  }
+
+  .delivery-details label {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
