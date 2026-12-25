@@ -440,6 +440,556 @@ id: 30,
     }
 
 },
+{
+  id: 31,
+  name: "Sunshine Belle Gown",
+  price: 28500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "Small": { stock: 999, images: ["Sunshine Belle Gown.jpeg"] },
+    "Medium": { stock: 999, images: ["Sunshine Belle Gown.jpeg"] },
+    "Large": { stock: 999, images: ["Sunshine Belle Gown.jpeg"] }
+  }
+},
+{
+  id: 32,
+  name: "Flay Floral",
+  price: 35000,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "Small": { stock: 999, images: ["flay floral.jpeg"] },
+    "Medium": { stock: 999, images: ["flay floral.jpeg"] },
+    "Large": { stock: 999, images: ["flay floral.jpeg"] }
+  }
+},
+{
+  id: 33,
+  name: "Classy Set",
+  price: 23500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "Small": { stock: 999, images: ["classy set.jpeg"] },
+    "Medium": { stock: 999, images: ["classy set.jpeg"] },
+    "Large": { stock: 999, images: ["classy set.jpeg"] }
+  }
+},
+{
+  id: 34,
+  name: "Zuri Curve Gown",
+  price: 24500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["zuri curve gown.jpeg"] },
+    Wine: { stock: 999, images: ["zuri curve gown.jpeg"] }
+  }
+},
+{
+  id: 35,
+  name: "Tube Gown",
+  price: 19500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["tube gown.jpeg"] }
+  }
+},
+{
+  id: 36,
+  name: "Stoned Jumpsiut",
+  price: 20500,
+  category: "jumpsuit",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["stoned jumpsiut.jpeg"] }
+  }
+},
+{
+  id: 37,
+  name: "Cover Up Jumpsuit",
+  price: 24500,
+  category: "jumpsuit",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Brown: { stock: 999, images: ["cover up jumpsuit.jpeg"] },
+    Black: { stock: 999, images: ["cover up jumpsuit.jpeg"] }
+  }
+},
+{
+  id: 38,
+  name: "Trimline Dress",
+  price: 27500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["trimline dress.jpeg"] }
+  }
+},
+{
+  id: 39,
+  name: "Helter Classy Top",
+  price: 12000,
+  category: "classy tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["helter classy top.jpeg"] },
+    White: { stock: 999, images: ["helter classy top.jpeg"] },
+    Brown: { stock: 999, images: ["helter classy top.jpeg"] },
+    Pink: { stock: 999, images: ["helter classy top.jpeg"] }
+  }
+},
+{
+  id: 40,
+  name: "Rosett Gown",
+  price: 26500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Cream: { stock: 999, images: ["rosett gown.jpeg"] },
+    Pink: { stock: 999, images: ["rosett gown 2.jpeg"] }
+  }
+},
+{
+  id: 41,
+  name: "Sexy Romper",
+  price: 23500,
+  category: "romper",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Red: { stock: 999, images: ["sexy romper.jpeg"] },
+    Brown: { stock: 999, images: ["sexy romper.jpeg"] }
+  }
+},
+{
+  id: 42,
+  name: "Ribbon Top",
+  price: 23500,
+  category: "sets",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["ribbon top.jpeg"] }
+  }
+},
+{
+  id: 43,
+  name: "Plaid Chick Set",
+  price: 23500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["plaid chick set.jpeg"] }
+  }
+},
+{
+  id: 44,
+  name: "Fringe Set",
+  price: 23500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["fringe set.jpeg"] }
+  }
+},
+{
+  id: 45,
+  name: "Net Gown",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["net gown.jpeg"] }
+  }
+},
+{
+  id: 46,
+  name: "Chocker Top",
+  price: 13500,
+  category: "classy tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["chocker top.jpeg"] },
+    Burgundy: { stock: 999, images: ["chocker top.jpeg"] },
+    Green: { stock: 999, images: ["chocker top.jpeg"] },
+    White: { stock: 999, images: ["chocker top.jpeg"] },
+    Nude: { stock: 999, images: ["chocker top.jpeg"] }
+  }
+},
+{
+  id: 47,
+  name: "Floral Top",
+  price: 21500,
+  category: "classy tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Yellow: { stock: 999, images: ["floral top.jpeg"] },
+    Brown: { stock: 999, images: ["floral top.jpeg"] },
+    Pink: { stock: 999, images: ["floral top.jpeg"] },
+    Black: { stock: 999, images: ["floral top.jpeg"] },
+    White: { stock: 999, images: ["floral top.jpeg"] }
+  }
+},
+{
+  id: 48,
+  name: "Capri Jumpsuit",
+  price: 23500,
+  category: "jumpsuit",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["capri jumpsuit 2.jpeg"] },
+    Burgundy: { stock: 999, images: ["capri jumpsuit.jpeg"] }
+  }
+},
+{
+  id: 49,
+  name: "Leopard Romper",
+  price: 23500,
+  category: "romper",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["leopard romper.jpeg"] }
+  }
+},
+{
+  id: 50,
+  name: "Plaid Set",
+  price: 33500,
+  category: "two piece",
+  sizes: ["One Size"],
+  colours: {
+    "One Colour": { stock: 999, images: ["plaid set.jpeg"] }
+  }
+},
+{
+  id: 51,
+  name: "Layered Dress",
+  price: 25500,
+  category: "gowns",
+  sizes: ["One Size"],
+  colours: {
+    Pink: { stock: 999, images: ["layered dress.jpeg"] },
+    Green: { stock: 999, images: ["layered dress.jpeg"] },
+    "Pink 2": { stock: 999, images: ["layered dress.jpeg"] },
+    Blue: { stock: 999, images: ["layered dress.jpeg"] }
+  }
+},
+{
+  id: 52,
+  name: "Midi Jumpsuit",
+  price: 23500,
+  category: "jumpsuit",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["midi jumpsuit.jpeg"] }
+  }
+},
+{
+  id: 53,
+  name: "Button Dress",
+  price: 27500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large", "Extra Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["button dress.jpeg"] }
+  }
+},
+{
+  id: 54,
+  name: "Corset Dress",
+  price: 22500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large", "Extra Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["corset dress.jpeg"] }
+  }
+},
+{
+  id: 55,
+  name: "Bandage Dress",
+  price: 24500,
+  category: "gowns",
+  sizes: ["One Size"],
+  colours: {
+    Red: { stock: 999, images: ["bandage dress 1.jpeg"] },
+    Yellow: { stock: 999, images: ["bandage dress 2.jpeg"] },
+    Pink: { stock: 999, images: ["bandage dress 3.jpeg"] }
+  }
+},
+{
+  id: 56,
+  name: "Flounce Dress",
+  price: 22500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Cream: { stock: 999, images: ["flounce dress.jpeg"] },
+    Blue: { stock: 999, images: ["flounce dress.jpeg"] },
+    Pink: { stock: 999, images: ["flounce dress.jpeg"] }
+  }
+},
+{
+  id: 57,
+  name: "Velvet Dress",
+  price: 22500,
+  category: "gowns",
+  sizes: ["Medium", "Large", "Extra Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["velvet dress.jpeg"] }
+  }
+},
+{
+  id: 58,
+  name: "Striped Top",
+  price: 17500,
+  category: "classy tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["striped top.jpeg"] }
+  }
+},
+{
+  id: 59,
+  name: "Zigzag Dress",
+  price: 25500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["zigzag dress.jpeg"] }
+  }
+},
+{
+  id: 60,
+  name: "Script Tee",
+  price: 12500,
+  category: "basic tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Pink: { stock: 999, images: ["script tee.jpeg"] },
+    White: { stock: 999, images: ["script tee.jpeg"] },
+    Black: { stock: 999, images: ["script tee.jpeg"] }
+  }
+},
+{
+  id: 61,
+  name: "Tiered Dress",
+  price: 21500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Brown: { stock: 999, images: ["tiered dress.jpeg"] },
+    Burgundy: { stock: 999, images: ["tiered dress 2.jpeg"] }
+  }
+},
+{
+  id: 62,
+  name: "Ruby Doll Dress",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["ruby doll dress.jpeg"] }
+  }
+},
+{
+  id: 63,
+  name: "Siren Dress",
+  price: 20500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["siren dress.jpeg"] }
+  }
+},
+{
+  id: 64,
+  name: "Plunge Dress",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["plunge dress.jpeg"] }
+  }
+},
+{
+  id: 65,
+  name: "Zebra Luxe Set",
+  price: 21500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["zebra luxe set.jpeg"] }
+  }
+},
+{
+  id: 66,
+  name: "Allure Dress",
+  price: 26500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["allure dress 1.jpeg"] },
+    Wine: { stock: 999, images: ["allure dress 2.jpeg"] }
+  }
+},
+{
+  id: 67,
+  name: "Boston Babe Top",
+  price: 9500,
+  category: "basic tops",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 30, images: ["boston babe top.jpeg"] }
+  }
+},
+{
+  id: 68,
+  name: "Muse Dress",
+  price: 21500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Burgundy: { stock: 999, images: ["muse dress.jpeg"] },
+    Green: { stock: 999, images: ["muse dress 2.jpeg"] }
+  }
+},
+{
+  id: 69,
+  name: "Princess Dress",
+  price: 28500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["princess dress.jpeg"] }
+  }
+},
+{
+  id: 70,
+  name: "Barbie Dress",
+  price: 21500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Black: { stock: 999, images: ["barbie dress 1.jpeg"] },
+    Pink: { stock: 999, images: ["barbie dress 2.jpeg"] },
+    White: { stock: 999, images: ["barbie dress 3.jpeg"] }
+  }
+},
+{
+  id: 71,
+  name: "Cutout Dress",
+  price: 21500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["cutout dress.jpeg"] }
+  }
+},
+{
+  id: 72,
+  name: "Slit Dress",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["slit dress.jpeg"] }
+  }
+},
+{
+  id: 73,
+  name: "Wine Set",
+  price: 24500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["wine set.jpeg"] }
+  }
+},
+{
+  id: 74,
+  name: "Fur Set",
+  price: 28500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["fur set.jpeg"] }
+  }
+},
+{
+  id: 75,
+  name: "Ruffle Dress",
+  price: 25500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    White: { stock: 999, images: ["ruffle dress 1.jpeg"] },
+    Pink: { stock: 999, images: ["ruffle dress 2.jpeg"] },
+    Cream: { stock: 999, images: ["ruffle dress 3.jpeg"] }
+  }
+},
+{
+  id: 76,
+  name: "Mermaid Dress",
+  price: 23500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    Red: { stock: 999, images: ["mermaid dress 1.jpeg"] },
+    Black: { stock: 999, images: ["mermaid dress 2.jpeg"] },
+    White: { stock: 999, images: ["mermaid dress 3.jpeg"] }
+  }
+},
+{
+  id: 77,
+  name: "Blush Dress",
+  price: 23500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["blush dress.jpeg"] }
+  }
+},
+{
+  id: 78,
+  name: "Fur Dress",
+  price: 28500,
+  category: "trending",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["fur dress.jpeg"] }
+  }
+},
+{
+  id: 79,
+  name: "Fuchsia Dress",
+  price: 26500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["fuchsia dress.jpeg"] }
+  }
+},
+{
+  id: 80,
+  name: "Doll Dress",
+  price: 27500,
+  category: "gowns",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["doll dress.jpeg"] }
+  }
+},
+{
+  id: 81,
+  name: "Peplum Dress",
+  price: 28500,
+  category: "two piece",
+  sizes: ["Small", "Medium", "Large"],
+  colours: {
+    "One Colour": { stock: 999, images: ["peplum dress.jpeg"] }
+  }
+},
 ];
 
 // ======================================
