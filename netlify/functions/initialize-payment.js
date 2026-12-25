@@ -7,8 +7,7 @@ exports.handler = async (event) => {
   }
 
   try {
-    const { email, items } = JSON.parse(event.body || "{}");
-
+    const { email, items, delivery } = JSON.parse(event.body || "{}");
     if (
       !email ||
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
@@ -83,7 +82,43 @@ exports.handler = async (event) => {
 
       total += price * quantity;
     }
+let deliveryFee = 0;
 
+    if (delivery?.method === "delivery") {
+      if (
+        !delivery.name ||
+        !delivery.phone ||
+        !delivery.state ||
+        !delivery.city ||
+        !delivery.address
+      ) {
+        return {
+          statusCode: 400,
+          body: JSON.stringify({
+            message: "Please provide complete delivery details."
+          })
+        };
+      }
+
+      if (Number(delivery.deliveryFee) === 4000) {
+        const isPortHarcourt =
+          delivery.state.toLowerCase().includes("rivers") &&
+          delivery.city.toLowerCase().includes("port harcourt");
+
+        if (!isPortHarcourt) {
+          return {
+            statusCode: 400,
+            body: JSON.stringify({
+              message: "The ₦4,000 delivery fee is only for Port Harcourt."
+            })
+          };
+        }
+
+        deliveryFee = 4000;
+      }
+    }
+
+    total += deliveryFee;
     if (!process.env.PAYSTACK_SECRET_KEY) {
       throw new Error("Paystack secret key is not configured.");
     }
@@ -97,11 +132,20 @@ exports.handler = async (event) => {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          email,
-          amount: total * 100,
-          currency: "NGN",
-          callback_url: "https://bumbea.name.ng/"
-        })
+  email,
+  amount: total * 100,
+  currency: "NGN",
+  callback_url: "https://bumbea.name.ng/",
+  metadata: {
+    delivery_method: delivery?.method || "pickup",
+    delivery_name: delivery?.name || "",
+    delivery_phone: delivery?.phone || "",
+    delivery_state: delivery?.state || "",
+    delivery_city: delivery?.city || "",
+    delivery_address: delivery?.address || "",
+    delivery_fee: deliveryFee
+  }
+})
       }
     );
 
