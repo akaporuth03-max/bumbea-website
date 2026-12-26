@@ -426,6 +426,59 @@
 
     }
 
+    .founder-hero {
+  padding: 55px 20px 65px;
+}
+
+.founder-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 6vw, 48px);
+  margin: 15px 0 25px;
+}
+
+.founder-photo {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto 22px;
+  overflow: hidden;
+  border-radius: 170px 170px 12px 12px;
+  box-shadow: 0 12px 35px rgba(190, 100, 145, .13);
+}
+
+.founder-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.founder-name {
+  font-family: "Playfair Display", serif;
+  color: #a83e70;
+  font-size: 27px;
+  margin: 10px 0 3px;
+}
+
+.founder-title {
+  color: #b64d7d;
+  font-size: 13px !important;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px !important;
+}
+
+@media (max-width: 600px) {
+  .founder-hero {
+    padding: 40px 20px 45px;
+  }
+
+  .founder-photo {
+    max-width: 280px;
+  }
+
+  .founder-name {
+    font-size: 24px;
+  }
+}
   </style>
 
 </head>
@@ -440,21 +493,31 @@
 
   </header>
 
-  <section class="hero">
+  <section class="hero founder-hero">
 
-    <small>Behind the brand</small>
+  <small>BEHIND THE BRAND</small>
 
-    <h1>Meet Ruth Mary Akapo</h1>
+  <h1>Meet the Founder</h1>
 
-    <p>
+  <div class="founder-photo">
 
-      Entrepreneur, technologist, creative professional
+    <img src="bumbea-ceo.jpeg" alt="Ruth Mary Akapo, Founder and CEO of Bumbea">
 
-      and the visionary behind Bumbea.
+  </div>
 
-    </p>
+  <h2 class="founder-name">Ruth Mary Akapo</h2>
 
-  </section>
+  <p class="founder-title">Founder & CEO, Bumbea</p>
+
+  <p>
+
+    Entrepreneur, technologist, creative professional
+
+    and the visionary behind Bumbea.
+
+  </p>
+
+</section>
 
   <main class="content">
 
