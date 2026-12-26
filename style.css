@@ -1665,3 +1665,91 @@ body.shop-page .categories {
   object-fit: cover;
   object-position: center;
 }
+/* BUMBEA — LUXURY MOBILE HOMEPAGE */
+@media (max-width: 600px) {
+
+  body:not(.shop-page):not(.contact-page) > .header {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 14px 5% !important;
+    gap: 12px !important;
+    justify-content: center !important;
+  }
+
+  body:not(.shop-page):not(.contact-page) > .header .logo {
+    font-size: 25px !important;
+    line-height: 1.1 !important;
+  }
+
+  body:not(.shop-page):not(.contact-page) > .header .logo span {
+    font-size: 8px !important;
+    margin-top: 4px;
+  }
+
+  body:not(.shop-page):not(.contact-page) > .header .navigation {
+    order: 2 !important;
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 20px !important;
+    font-size: 12px !important;
+  }
+
+  .hero {
+    min-height: 0 !important;
+    padding: 30px 6% 25px !important;
+    gap: 22px !important;
+    grid-template-columns: 1fr !important;
+    text-align: center !important;
+  }
+
+  .hero-content {
+    width: 100% !important;
+  }
+
+  .eyebrow {
+    font-size: 10px !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 8vw, 38px) !important;
+    line-height: 1.12 !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hero-description {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin: 0 auto 18px !important;
+    max-width: 340px !important;
+  }
+
+  .hero .primary-button {
+    padding: 13px 19px !important;
+    font-size: 10px !important;
+  }
+
+  .hero-image {
+    width: 100% !important;
+    height: 340px !important;
+    margin: 0 auto !important;
+    border-radius: 100px 100px 8px 8px !important;
+    overflow: hidden !important;
+  }
+
+  .hero-image video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+
+  .image-caption {
+    display: none !important;
+  }
+
+  .floating-decoration {
+    display: none !important;
+  }
+}
