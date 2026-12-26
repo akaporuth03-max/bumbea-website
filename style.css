@@ -1318,3 +1318,270 @@ body.shop-page .categories {
     padding: 10px;
   }
 }
+/* ==========================================
+   BUMBEA — PROFESSIONAL MOBILE EXPERIENCE
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  /* Overall typography and page spacing */
+  body {
+    font-family: "DM Sans", sans-serif;
+    background: #ffffff;
+    color: #30242a;
+  }
+
+  /* Header */
+  .header {
+    min-height: 76px;
+    height: auto;
+    padding: 16px 5% !important;
+    gap: 14px;
+    justify-content: center;
+    background: #ffffff;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.04);
+  }
+
+  .logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+  }
+
+  .navigation {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 17px !important;
+    font-size: 12px;
+  }
+
+  .navigation a {
+    white-space: nowrap;
+  }
+
+  .cart-button {
+    padding: 9px 13px !important;
+    border-radius: 25px;
+    font-size: 12px;
+  }
+
+  /* Homepage hero */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 65px 7% 45px;
+    min-height: auto;
+    background: #fffafd;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+  }
+
+  .hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(39px, 10vw, 48px);
+    line-height: 1.17;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+  }
+
+  .hero-description {
+    max-width: 330px;
+    margin: 0 auto 25px;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 390px;
+    border-radius: 150px 150px 8px 8px;
+    box-shadow: none;
+  }
+
+  .image-caption {
+    font-size: 13px;
+  }
+
+  /* Benefits */
+  .benefits {
+    padding: 27px 8%;
+    gap: 16px;
+    align-items: center;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* Shop page */
+  body.shop-page {
+    background: #ffffff !important;
+  }
+
+  body.shop-page .shop-section {
+    background: #ffffff !important;
+    padding: 48px 5% 60px !important;
+  }
+
+  body.shop-page .shop-section h1 {
+    font-family: "Playfair Display", serif;
+    color: #30242a;
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-align: center;
+    white-space: normal !important;
+    margin: 0 0 25px !important;
+  }
+
+  /* Category navigation */
+  body.shop-page .categories {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    overflow-x: auto !important;
+    padding: 8px 0 18px !important;
+    margin-bottom: 22px !important;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.shop-page .categories::-webkit-scrollbar {
+    display: none;
+  }
+
+  body.shop-page .category {
+    flex: 0 0 auto !important;
+    padding: 10px 16px !important;
+    margin: 0 !important;
+    border: 1px solid #e9b7cd !important;
+    border-radius: 30px !important;
+    background: #ffffff;
+    color: #9e5274;
+    font-size: 12px !important;
+    font-weight: 500;
+  }
+
+  body.shop-page .category.active {
+    background: #d95d91 !important;
+    color: #ffffff !important;
+  }
+
+  /* Product grid — preserve two columns */
+  body.shop-page #productGrid.product-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 15px !important;
+    padding: 5px 0 !important;
+    width: 100% !important;
+  }
+
+  /* Keep existing product image proportions */
+  body.shop-page #productGrid .product-image {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+  }
+
+  body.shop-page #productGrid .product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    transform: scale(1.22) !important;
+  }
+
+  /* Product cards */
+  body.shop-page #productGrid .product-card {
+    padding: 0 !important;
+    border: 1px solid #f1e8ec !important;
+    border-radius: 10px !important;
+    box-shadow: 0 3px 13px rgba(50, 30, 40, 0.045) !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+  }
+
+  body.shop-page #productGrid .product-info {
+    padding: 12px 10px !important;
+  }
+
+  body.shop-page #productGrid .product-info h3 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    min-height: 39px !important;
+    color: #30242a !important;
+  }
+
+  body.shop-page #productGrid .product-price {
+    font-size: 15px !important;
+    color: #c94f82 !important;
+    font-weight: 700 !important;
+  }
+
+  body.shop-page #productGrid .add-button {
+    border-radius: 5px !important;
+    padding: 11px 5px !important;
+    font-size: 11px !important;
+    letter-spacing: .4px;
+  }
+
+  /* About section */
+  .about-section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-image {
+    min-height: 250px;
+    padding: 35px 20px;
+  }
+
+  .about-content {
+    padding: 50px 8%;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  /* Contact and footer */
+  .contact-section {
+    padding: 55px 7%;
+  }
+
+  footer {
+    padding: 40px 20px;
+  }
+
+  footer p {
+    line-height: 1.8;
+  }
+
+  /* Delivery details */
+  .delivery-details {
+    margin: 20px 0;
+  }
+}
