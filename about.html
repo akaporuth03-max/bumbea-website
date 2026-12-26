@@ -1,269 +1,593 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Meet Ruth Mary Akapo, entrepreneur, web developer, AI creator and CEO of Bumbea.">
+
   <title>About Ruth Mary Akapo | Bumbea</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
+
     * {
+
       margin: 0;
+
       padding: 0;
+
       box-sizing: border-box;
+
     }
 
     body {
-      font-family: Arial, sans-serif;
-      background: #fff9fc;
-      color: #42313a;
+
+      font-family: "DM Sans", sans-serif;
+
+      background: #fffafd;
+
+      color: #30242a;
+
       line-height: 1.8;
+
     }
 
     header {
-      background: white;
-      padding: 20px 7%;
+
+      min-height: 82px;
+
+      padding: 16px 7%;
+
       display: flex;
-      justify-content: space-between;
+
       align-items: center;
-      border-bottom: 1px solid #f5dce8;
+
+      justify-content: space-between;
+
+      gap: 15px;
+
+      background: #fff;
+
+      border-bottom: 1px solid #f3e5eb;
+
     }
 
     .logo {
-      color: #d65c91;
-      font-size: 27px;
-      font-weight: bold;
-      letter-spacing: 2px;
+
+      font-family: "Playfair Display", serif;
+
+      color: #d95d91;
+
+      font-size: 25px;
+
+      font-weight: 700;
+
+      letter-spacing: 3px;
+
     }
 
     header a {
-    color: #d65c91;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 22px;
-}
-.back-arrow {
-    font-weight: 300;
-    font-size: 24px;
-    margin-right: 5px;
-}
+
+      color: #a64d76;
+
+      text-decoration: none;
+
+      font-size: 13px;
+
+      font-weight: 600;
+
+      white-space: nowrap;
+
+    }
+
+    .back-arrow {
+
+      margin-right: 5px;
+
+      font-size: 17px;
+
+    }
 
     .hero {
+
       text-align: center;
-      padding: 85px 20px;
-      background: linear-gradient(135deg, #ffe1ee, #fff7fb, #e5f5ff);
+
+      padding: 85px 7%;
+
+      background: linear-gradient(135deg, #fff0f7, #fffafd, #edf8fd);
+
     }
 
     .hero small {
+
       color: #b64d7d;
+
+      font-size: 11px;
+
+      font-weight: 700;
+
       letter-spacing: 4px;
+
       text-transform: uppercase;
+
     }
 
     .hero h1 {
-      font-size: clamp(35px, 6vw, 58px);
+
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(36px, 6vw, 54px);
+
+      font-weight: 500;
+
+      line-height: 1.2;
+
       color: #a83e70;
-      margin: 15px 0;
+
+      margin: 18px 0;
+
     }
 
     .hero p {
-      max-width: 650px;
+
+      max-width: 600px;
+
       margin: auto;
-      font-size: 17px;
+
+      font-size: 15px;
+
+      color: #75656d;
+
+      line-height: 1.9;
+
     }
 
     .content {
-      max-width: 900px;
-      margin: 55px auto;
-      padding: 0 22px;
+
+      width: 100%;
+
+      max-width: 850px;
+
+      margin: 65px auto;
+
+      padding: 0 24px;
+
     }
 
     .section {
-      background: white;
-      padding: 35px;
-      border-radius: 20px;
+
+      background: #fff;
+
+      padding: 38px;
+
+      border: 1px solid #f3e8ed;
+
+      border-radius: 14px;
+
       margin-bottom: 25px;
-      box-shadow: 0 8px 30px rgba(190, 100, 145, 0.08);
+
+      box-shadow: 0 5px 22px rgba(80, 30, 55, 0.035);
+
     }
 
-    h2 {
+    .section h2 {
+
+      font-family: "Playfair Display", serif;
+
+      font-size: 29px;
+
+      font-weight: 500;
+
       color: #b64d7d;
-      margin-bottom: 15px;
+
+      margin-bottom: 17px;
+
+    }
+
+    .section p {
+
+      color: #75656d;
+
+      font-size: 14px;
+
+      line-height: 1.95;
+
+      margin-bottom: 14px;
+
     }
 
     .skills {
+
       display: flex;
+
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 20px;
+
+      gap: 10px;
+
+      margin-top: 22px;
+
     }
 
     .skills span {
-      background: #ffedf5;
-      color: #a83e70;
-      padding: 10px 16px;
+
+      background: #fff1f7;
+
+      color: #a64d76;
+
+      border: 1px solid #f3d8e5;
+
+      padding: 9px 15px;
+
       border-radius: 30px;
-      font-size: 14px;
-      font-weight: bold;
+
+      font-size: 12px;
+
+      font-weight: 600;
+
     }
 
     .brand {
-      background: linear-gradient(135deg, #fbd8e8, #e7f5ff);
+
+      background: linear-gradient(135deg, #fff0f7, #f0f9fd);
+
+      border: none;
+
       text-align: center;
+
+      padding: 45px 38px;
+
+    }
+
+    .brand h2 {
+
+      color: #a83e70;
+
     }
 
     .contact {
+
       text-align: center;
+
     }
 
     .contact a {
+
       display: inline-block;
-      margin: 10px 5px;
-      padding: 12px 20px;
-      background: #b64d7d;
+
+      margin: 12px 5px 0;
+
+      padding: 12px 21px;
+
+      background: #d95d91;
+
       color: white;
+
       border-radius: 30px;
+
       text-decoration: none;
-      font-weight: bold;
-      overflow-wrap: anywhere;
+
+      font-size: 13px;
+
+      font-weight: 600;
+
+      transition: .2s;
+
+    }
+
+    .contact a:hover {
+
+      background: #b83f73;
+
     }
 
     footer {
+
       text-align: center;
-      padding: 25px;
+
+      padding: 28px 20px;
+
       background: #fff;
-      color: #98627b;
-      border-top: 1px solid #f5dce8;
+
+      color: #8d7180;
+
+      border-top: 1px solid #f3e5eb;
+
+      font-size: 12px;
+
     }
 
     @media (max-width: 600px) {
+
       header {
-        padding: 18px;
+
+        min-height: 72px;
+
+        padding: 14px 5%;
+
+      }
+
+      .logo {
+
+        font-size: 21px;
+
+        letter-spacing: 2px;
+
+      }
+
+      header a {
+
+        font-size: 12px;
+
+      }
+
+      .hero {
+
+        padding: 65px 7%;
+
+      }
+
+      .hero small {
+
+        font-size: 10px;
+
+        letter-spacing: 3px;
+
+      }
+
+      .hero h1 {
+
+        font-size: 36px;
+
+        line-height: 1.25;
+
+        margin: 17px 0;
+
+      }
+
+      .hero p {
+
+        font-size: 14px;
+
+        line-height: 1.9;
+
+      }
+
+      .content {
+
+        margin: 35px auto;
+
+        padding: 0 17px;
+
       }
 
       .section {
-        padding: 25px 20px;
+
+        padding: 27px 21px;
+
+        margin-bottom: 18px;
+
+        border-radius: 12px;
+
       }
+
+      .section h2 {
+
+        font-size: 25px;
+
+      }
+
+      .section p {
+
+        font-size: 13px;
+
+        line-height: 1.9;
+
+      }
+
+      .skills {
+
+        gap: 8px;
+
+      }
+
+      .skills span {
+
+        padding: 8px 12px;
+
+        font-size: 11px;
+
+      }
+
+      .brand {
+
+        padding: 32px 22px;
+
+      }
+
+      .contact a {
+
+        margin: 8px 3px;
+
+        padding: 11px 16px;
+
+        font-size: 12px;
+
+      }
+
     }
-    .hero {
-      padding: 55px 20px;
-  }
 
-  .hero h1 {
-      font-size: 34px;
-      line-height: 1.2;
-  }
-
-  .hero p {
-      font-size: 17px;
-      line-height: 1.7;
-  }
-
-  .hero small {
-      font-size: 13px;
-  }
-
-  .section h2 {
-      font-size: 27px;
-  }
   </style>
+
 </head>
 
 <body>
 
   <header>
-    <div class="logo">ABOUT</div>
 
-<a href="index.html"><span class="back-arrow">←</span> Back to Shop</a>
+    <div class="logo">BUMBEA</div>
+
+    <a href="shop.html"><span class="back-arrow">←</span> Back to Shop</a>
+
   </header>
 
   <section class="hero">
+
     <small>Behind the brand</small>
+
     <h1>Meet Ruth Mary Akapo</h1>
+
     <p>
+
       Entrepreneur, technologist, creative professional
+
       and the visionary behind Bumbea.
+
     </p>
+
   </section>
 
   <main class="content">
 
     <section class="section">
+
       <h2>About Me</h2>
+
       <p>
+
         My name is Ruth Mary Akapo. I am a passionate,
+
         multi-skilled entrepreneur with interests in
+
         technology, digital creativity, business and innovation.
+
       </p>
+
       <p>
+
         I believe in learning, creating, building opportunities
+
         and turning ideas into something meaningful. My journey
+
         brings together technology, creativity, business and
+
         a passion for helping others grow.
+
       </p>
+
     </section>
 
     <section class="section">
+
       <h2>What I Do</h2>
+
       <p>
+
         I work across different professional fields, combining
+
         technical knowledge, creativity and business experience.
+
       </p>
 
       <div class="skills">
+
         <span>Web Developer</span>
+
         <span>AI Creator & Tutor</span>
+
         <span>Virtual Assistant</span>
+
         <span>Social Media Manager</span>
+
         <span>Importer</span>
+
         <span>Coder</span>
+
         <span>Computer Networking</span>
+
         <span>Procuring Agent</span>
+
         <span>Entrepreneur</span>
+
       </div>
+
     </section>
 
     <section class="section brand">
+
       <h2>The Woman Behind Bumbea</h2>
+
       <p>
+
         I am the CEO of Bumbea, a fashion brand built around
+
         style, confidence and the joy of looking good.
+
       </p>
+
       <p>
+
         Bumbea represents my passion for entrepreneurship
+
         and my desire to build a brand that can grow beyond
+
         borders and connect with women everywhere.
+
       </p>
+
     </section>
 
     <section class="section">
+
       <h2>My Vision</h2>
+
       <p>
+
         My vision is to keep growing, exploring new possibilities,
+
         building successful businesses and empowering others
+
         through knowledge, creativity and innovation.
+
       </p>
+
     </section>
 
     <section class="section contact">
+
       <h2>Let's Connect</h2>
+
       <p>For business enquiries, collaborations and connections:</p>
 
-      <a href="mailto:akaporuth03@gmail.com">
-        Email Me
-      </a>
+      <a href="mailto:akaporuth03@gmail.com">Email Me</a>
 
       <a href="https://www.tiktok.com/@girllikeruthy45"
+
          target="_blank" rel="noopener noreferrer">
+
         TikTok: @girllikeruthy45
+
       </a>
+
     </section>
 
   </main>
 
   <footer>
+
     © 2026 Ruth Mary Akapo | Bumbea. All rights reserved.
+
   </footer>
 
 </body>
+
 </html>
