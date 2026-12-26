@@ -1585,3 +1585,75 @@ body.shop-page .categories {
     margin: 20px 0;
   }
 }
+/* BUMBEA — MOBILE SPACING REFINEMENT */
+@media (max-width: 600px) {
+
+  /* Compact, balanced header */
+  body.shop-page .header {
+    padding: 15px 4% !important;
+    gap: 12px !important;
+    min-height: auto !important;
+  }
+
+  body.shop-page .logo {
+    font-size: 22px !important;
+    letter-spacing: 2px !important;
+    line-height: 1.2;
+  }
+
+  body.shop-page .logo span {
+    font-size: 8px !important;
+    letter-spacing: 2px !important;
+    margin-top: 4px;
+  }
+
+  body.shop-page .navigation {
+    gap: 15px !important;
+    font-size: 12px !important;
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  body.shop-page .cart-button {
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+  }
+
+  /* Shop heading */
+  body.shop-page .shop-section {
+    padding: 32px 5% 45px !important;
+  }
+
+  body.shop-page .shop-section h1 {
+    font-size: 29px !important;
+    line-height: 1.25 !important;
+    margin-bottom: 20px !important;
+  }
+
+  /* Category spacing */
+  body.shop-page .categories {
+    margin-bottom: 14px !important;
+    padding-bottom: 12px !important;
+    gap: 9px !important;
+  }
+
+  body.shop-page .category {
+    font-size: 11px !important;
+    padding: 9px 14px !important;
+  }
+
+  /* Product information */
+  body.shop-page #productGrid .product-info {
+    padding: 10px 9px !important;
+  }
+
+  body.shop-page #productGrid .product-info h3 {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    min-height: 36px !important;
+  }
+
+  body.shop-page #productGrid .product-price {
+    font-size: 14px !important;
+  }
+}
