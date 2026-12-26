@@ -55,13 +55,51 @@
 
      <div class="hero-image">
 
-  <video autoplay muted loop playsinline webkit-playsinline preload="auto">
+  <video
+
+    id="bumbeaHeroVideo"
+
+    autoplay
+
+    muted
+
+    playsinline
+
+    webkit-playsinline
+
+    loop
+
+    preload="auto"
+
+    disablepictureinpicture
+
+  >
 
     <source src="home%20page%20video.mp4" type="video/mp4">
 
   </video>
 
 </div>
+
+<script>
+
+  const bumbeaVideo = document.getElementById("bumbeaHeroVideo");
+
+  bumbeaVideo.muted = true;
+
+  bumbeaVideo.defaultMuted = true;
+
+  window.addEventListener("load", () => {
+
+    bumbeaVideo.play().catch(error => {
+
+      console.log("Autoplay was blocked by the browser:", error);
+
+    });
+
+  });
+
+</script>
       <div class="floating-decoration">♡</div>
     </section>
 
