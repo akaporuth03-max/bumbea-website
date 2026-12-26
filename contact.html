@@ -1,24 +1,380 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Bumbea</title>
-    <link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Contact Bumbea for customer enquiries, complaints and support.">
+
+  <title>Contact Us | Bumbea</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    body.contact-page {
+
+      font-family: "DM Sans", sans-serif;
+
+      background: #fffafd;
+
+      color: #30242a;
+
+      min-height: 100vh;
+
+    }
+
+    body.contact-page header {
+
+      min-height: 80px;
+
+      padding: 15px 7%;
+
+      background: #fff;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      gap: 20px;
+
+      box-shadow: 0 2px 12px rgba(0,0,0,.04);
+
+    }
+
+    body.contact-page header h1 {
+
+      font-family: "Playfair Display", serif;
+
+      color: #d95d91;
+
+      font-size: 26px;
+
+      letter-spacing: 3px;
+
+      margin: 0;
+
+    }
+
+    body.contact-page nav {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 25px;
+
+    }
+
+    body.contact-page nav a {
+
+      color: #594653;
+
+      font-size: 13px;
+
+      font-weight: 500;
+
+      text-decoration: none;
+
+    }
+
+    body.contact-page nav a:hover {
+
+      color: #d95d91;
+
+    }
+
+    body.contact-page main {
+
+      width: calc(100% - 40px);
+
+      max-width: 680px;
+
+      margin: 65px auto;
+
+      padding: 55px 50px;
+
+      background: #fff;
+
+      border: 1px solid #f2e5eb;
+
+      border-radius: 15px;
+
+      box-shadow: 0 8px 30px rgba(80,30,55,.045);
+
+      text-align: center;
+
+    }
+
+    body.contact-page main h2 {
+
+      font-family: "Playfair Display", serif;
+
+      color: #b64d7d;
+
+      font-size: clamp(34px, 5vw, 45px);
+
+      font-weight: 500;
+
+      line-height: 1.25;
+
+      margin-bottom: 18px;
+
+    }
+
+    body.contact-page main > p {
+
+      color: #806f77;
+
+      font-size: 14px;
+
+      line-height: 1.8;
+
+      margin-bottom: 35px;
+
+    }
+
+    body.contact-page form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 11px;
+
+      text-align: left;
+
+      margin-top: 30px;
+
+    }
+
+    body.contact-page form label {
+
+      color: #a64d76;
+
+      font-size: 13px;
+
+      font-weight: 700;
+
+      margin-top: 10px;
+
+    }
+
+    body.contact-page form input,
+
+    body.contact-page form textarea {
+
+      width: 100%;
+
+      padding: 15px 16px;
+
+      border: 1px solid #dcecf3;
+
+      border-radius: 8px;
+
+      background: #fbfdff;
+
+      font-family: "DM Sans", sans-serif;
+
+      font-size: 14px;
+
+      color: #30242a;
+
+      outline: none;
+
+      transition: .2s;
+
+    }
+
+    body.contact-page form input:focus,
+
+    body.contact-page form textarea:focus {
+
+      border-color: #d95d91;
+
+      background: #fff;
+
+      box-shadow: 0 0 0 3px rgba(217,93,145,.08);
+
+    }
+
+    body.contact-page form textarea {
+
+      min-height: 145px;
+
+      resize: vertical;
+
+    }
+
+    body.contact-page form button {
+
+      width: 100%;
+
+      margin-top: 17px;
+
+      padding: 16px;
+
+      border: none;
+
+      border-radius: 6px;
+
+      background: #d95d91;
+
+      color: #fff;
+
+      font-family: "DM Sans", sans-serif;
+
+      font-size: 12px;
+
+      font-weight: 700;
+
+      letter-spacing: 1.5px;
+
+      cursor: pointer;
+
+      transition: .2s;
+
+    }
+
+    body.contact-page form button:hover {
+
+      background: #b83f73;
+
+    }
+
+    @media (max-width: 600px) {
+
+      body.contact-page header {
+
+        padding: 17px 5%;
+
+        flex-direction: column;
+
+        gap: 15px;
+
+      }
+
+      body.contact-page header h1 {
+
+        font-size: 23px;
+
+      }
+
+      body.contact-page nav {
+
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 19px;
+
+      }
+
+      body.contact-page nav a {
+
+        font-size: 12px;
+
+      }
+
+      body.contact-page main {
+
+        width: calc(100% - 30px);
+
+        margin: 35px auto;
+
+        padding: 36px 22px;
+
+        border-radius: 13px;
+
+      }
+
+      body.contact-page main h2 {
+
+        font-size: 32px;
+
+        line-height: 1.3;
+
+      }
+
+      body.contact-page main > p {
+
+        font-size: 13px;
+
+        margin-bottom: 25px;
+
+      }
+
+      body.contact-page form {
+
+        margin-top: 24px;
+
+        gap: 9px;
+
+      }
+
+      body.contact-page form label {
+
+        font-size: 12px;
+
+      }
+
+      body.contact-page form input,
+
+      body.contact-page form textarea {
+
+        padding: 14px;
+
+        font-size: 14px;
+
+      }
+
+      body.contact-page form textarea {
+
+        min-height: 130px;
+
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body class="contact-page">
 
-    <header>
-        <h1>BUMBEA</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+  <header>
 
-    <main>
+    <h1>BUMBEA</h1>
+
+    <nav>
+
+      <a href="index.html">Home</a>
+
+      <a href="shop.html">Shop</a>
+
+      <a href="about.html">About</a>
+
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <main>
 
     <h2>Let's Talk, Pretty! ♡</h2>
 
@@ -26,47 +382,47 @@
 
     <form id="contactForm">
 
-        <label>Your Name</label>
+      <label for="customerName">Your Name</label>
 
-        <input type="text" id="customerName"
+      <input type="text" id="customerName"
 
-               placeholder="Enter your name" required>
+             placeholder="Enter your name" required>
 
-        <label>Your Email</label>
+      <label for="customerEmail">Your Email</label>
 
-        <input type="email" id="customerEmail"
+      <input type="email" id="customerEmail"
 
-               placeholder="Enter your email" required>
+             placeholder="Enter your email" required>
 
-        <label>Your Message</label>
+      <label for="customerMessage">Your Message</label>
 
-        <textarea id="customerMessage"
+      <textarea id="customerMessage"
 
-                  placeholder="Write your complaint or enquiry..."
+                placeholder="Write your complaint or enquiry..."
 
-                  required></textarea>
+                required></textarea>
 
-        <button type="submit">SEND MESSAGE ♡</button>
+      <button type="submit">SEND MESSAGE ♡</button>
 
     </form>
 
-</main>
+  </main>
 
-<script>
+  <script>
 
-document.getElementById("contactForm").addEventListener("submit", function(e) {
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
 
-    e.preventDefault();
+      e.preventDefault();
 
-    const name = document.getElementById("customerName").value;
+      const name = document.getElementById("customerName").value;
 
-    const email = document.getElementById("customerEmail").value;
+      const email = document.getElementById("customerEmail").value;
 
-    const message = document.getElementById("customerMessage").value;
+      const message = document.getElementById("customerMessage").value;
 
-    const subject = encodeURIComponent("Bumbea Customer Enquiry");
+      const subject = encodeURIComponent("Bumbea Customer Enquiry");
 
-    const body = encodeURIComponent(
+      const body = encodeURIComponent(
 
         "Name: " + name +
 
@@ -74,15 +430,16 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 
         "\n\nMessage:\n" + message
 
-    );
+      );
 
-    window.location.href =
+      window.location.href =
 
         "mailto:bumbea70@gmail.com?subject=" + subject + "&body=" + body;
 
-});
+    });
 
-</script>
+  </script>
 
 </body>
+
 </html>
