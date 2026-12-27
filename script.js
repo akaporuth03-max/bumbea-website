@@ -39,19 +39,26 @@ const products = [
   }
 },
   {
-    id: 2,
-    name: "Capcheck Combo",
-    price: 12000,
-    category: "sets",
-    sizes: ["Small", "Medium"],
-    colours: {
-      Green: { stock: 0, images: ["checkers combo 3.jpeg" ] },
-      Pink: { stock: 0, images: ["checkers combo 1.jpeg"] },
-      White: { stock: 0, images: ["checkers combo 2.jpeg"] },
-      Red: { stock: 0, images: ["checkers combo 4.jpeg"] }
+  id: 2,
+  name: "Sexy Capri Jean",
+  price: 8000,
+  category: "capri jean",
+  sizes: ["S", "M", "L"],
+  colours: {
+    Grey: {
+      stock: 1,
+      images: ["sexy capri jean 1.jpeg"]
+    },
+    Black: {
+      stock: 3,
+      images: ["sexy capri jean 2.jpeg"]
+    },
+    Blue: {
+      stock: 1,
+      images: ["sexy capri jean 3.jpeg"]
     }
-  },
-
+  }
+},
   {
     id: 3,
     name: "Checkers Crop Shirt",
@@ -81,95 +88,73 @@ const products = [
   },
 
   
-    {
+   {
   id: 5,
-  name: "Belt Bum Shorts",
+  name: "Belt Bumshort",
+  category: "Bumshort",
   price: 8000,
-  category: "bumshorts",
-  sizes: ["Small", "Medium"],
-  colours: {
-    Pink: {
-      stock: 1,
-      images: [
-        "belt bumshort 1.jpeg",
-        "belt bumshort 1b.jpeg"
-      ]
+  sizes: ["M", "L"],
+  stock: 1,
+  image: "belt-bumshort.jpg"
+}
     },
-    White: {
-      stock: 0,
-      images: [
-        "belt bumshort 2.jpeg",
-        "belt bumshort 2b.jpeg"
-      ]
-    },
-    Yellow: {
-      stock: 0,
-      images: [
-        "belt bumshort 3.jpeg",
-        "belt bumshort 3b.jpeg"
-      ]
-    }
-  }
+   
+
+  {
+  id: 6,
+  name: "Jean Bumshort",
+  category: "Bumshort",
+  price: 6500,
+  sizes: ["L"],
+  stock: 1,
+  image: "jean-bumshort.jpg"
+}
+  },
+
+  {
+  id: 7,
+  name: "Plain Bumshort",
+  category: "Bumshort",
+  price: 7500,
+  sizes: ["L"],
+  stock: 1,
+  image: "plain-bumshort.jpg"
+}
+  },
+
+  {
+  id: 8,
+  name: "Stone Sexy",
+  category: "gowns",
+  price: 23500,
+  sizes: ["S", "M", "L"],
+  stock: 999,
+  image: "stone-sexy.jpeg"
+},
+
+ {
+  id: 9,
+  name: "Sexy Rope",
+  category: "jumpsuit",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  stock: 999,
+  image: "sexy-rope.jpeg"
 },
 
   {
-    id: 6,
-    name: "Jean Bum Shorts",
-    price: 7000,
-    category: "bumshorts",
-    sizes: ["Small", "Medium"],
-    colours: {
-       jean: { stock: 1, images: ["bumshort jean1.jpeg"] },
-       jean: { stock: 0, images: ["bumshort jean2.jpeg"] },
-      
+  id: 10,
+  name: "Pinky Set",
+  price: 23500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["pinky set.jpeg"]
     }
-  },
-
-  {
-    id: 7,
-    name: "Hello Kitty Bum Shorts",
-    price: 8000,
-    category: "bumshorts",
-    sizes: ["Small", "Medium"],
-    colours: {
-      pink: { stock: 0, images: ["hello kitty 2.jpeg"] },
-      jean: { stock: 0, images: ["hello kitty bumshort 1.jpeg"] },
-      
-    }
-  },
-
-  {
-    id: 8,
-    name: "Kitty Bum Shorts",
-    price: 6500,
-    category: "bumshorts",
-    sizes: ["Small", "Medium"],
-    colours: {
-      "Standard": { stock: 0, images: ["kitty bumshort.jpeg"] }
-    }
-  },
-
-  {
-    id: 9,
-    name: "Rope Bum Shorts",
-    price: 8000,
-    category: "bumshorts",
-    sizes: ["Small", "Medium"],
-    colours: {
-      "Standard": { stock: 1, images: ["rope bumshort.jpeg"] }
-    }
-  },
-
-  {
-    id: 10,
-    name: "Bumshort and Top Combo",
-    price: 12000,
-    category: "sets",
-    sizes: ["Small", "Medium"],
-    colours: {
-      "One design": { stock: 0, images: ["top and rope bumshort combo.jpeg"] }
-    }
-  },
+  }
+},
 
   
   {
@@ -185,31 +170,31 @@ const products = [
     }
   },
   {
-    id: 12,
-    name: "Polka Dot Top & Bumshort Set",
-    price: 12000,
-    category: "sets",
-    sizes: ["Small", "Medium"],
-    colours: {
-        Standard: {
-            stock: 0,
-            images: ["Navy Polka Dot Set.jpeg"]
-        }
+  id: 12,
+  name: "Classy Girl",
+  price: 25500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["classy girl.jpeg"]
     }
+  }
 },
 
 {
-    id: 13,
-    name: "Striped Top & Heart Bumshort Set",
-    price: 13000,
-    category: "sets",
-    sizes: ["Medium"],
-    colours: {
-        Standard: {
-            stock: 0,
-            images: ["Striped Top & Heart Bumshort.jpeg"]
-        }
+  id: 13,
+  name: "Casual Girly",
+  price: 22500,
+  category: "jumpsuit",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["casual girly.jpeg"]
     }
+  }
 },
 {
   id: 14,
@@ -263,12 +248,19 @@ const products = [
 },
 {
   id: 19,
-  name: "My Pleasure Top",
-  price: 9000,
-  category: "basic top",
-  sizes: ["One size"],
+  name: "Fly Girl Set",
+  price: 32500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
   colours: {
-    "One color": { stock: 0, images: ["my pleasure top.jpeg"] }
+    Yellow: {
+      stock: 999,
+      images: ["fly girl set .jpeg"]
+    },
+    Blue: {
+      stock: 999,
+      images: ["fly girl set .jpeg"]
+    }
   }
 },
 {
@@ -303,30 +295,29 @@ const products = [
 },
 {
   id: 23,
-  name: "Spider Top",
-  price: 10000,
-  category: "basic top",
-  sizes: ["One size"],
+  name: "Sexy White",
+  price: 23500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
   colours: {
-    "One colour": { stock: 0, images: ["spider top.jpeg"] }
+    White: {
+      stock: 999,
+      images: ["sexy white.jpeg"]
+    }
   }
 },
 {
-    id: 24,
-    name: "Bubble Pant",
-    price: 12000,
-    category: "sets",
-    sizes: ["Yellow", "Pink"],
-    colours: {
-        "Yellow": {
-            stock: 0,
-            images: ["yellow bubble pant.jpeg"]
-        },
-        "Pink": {
-            stock: 0,
-            images: ["pink bubble pant.jpeg"]
-        }
+  id: 24,
+  name: "Fly Girl Set 2",
+  price: 30500,
+  category: "two piece",
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["fly girl set 2.jpeg"]
     }
+  }
 },
 {
     id: 25,
@@ -411,28 +402,18 @@ const products = [
 },
 {
 
-id: 30,
-
-    name: "Light Blue Baggy Jean",
-
-    price: 10000,
-
-    category: "baggy jean",
-
-    sizes: ["Small"],
-
-    colours: {
-
-        "Light Blue": {
-
-            stock: 0,
-
-            images: ["light blue baggy jean.jpeg"]
-
-        }
-
+{
+  id: 30,
+  name: "Classy Baggy",
+  price: 28500,
+  category: "baggy jeans",
+  sizes: ["S", "M", "L", "XL"],
+  colours: {
+    Blue: {
+      stock: 999,
+      images: ["classy baggy.jpeg"]
     }
-
+  }
 },
 {
   id: 31,
