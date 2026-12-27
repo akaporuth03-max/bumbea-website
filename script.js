@@ -88,60 +88,71 @@ const products = [
   },
 
   
-   {
+ {
   id: 5,
   name: "Belt Bumshort",
   category: "Bumshort",
   price: 8000,
   sizes: ["M", "L"],
-  stock: 1,
-  image: "belt-bumshort.jpg"
-}
-    },
-   
-
-  {
+  colours: {
+    "One Colour": {
+      stock: 1,
+      images: ["belt-bumshort.jpeg"]
+    }
+  }
+},
+{
   id: 6,
   name: "Jean Bumshort",
   category: "Bumshort",
   price: 6500,
   sizes: ["L"],
-  stock: 1,
-  image: "jean-bumshort.jpg"
-}
-  },
-
-  {
+  colours: {
+    "One Colour": {
+      stock: 1,
+      images: ["jean-bumshort.jpeg"]
+    }
+  }
+},
+{
   id: 7,
   name: "Plain Bumshort",
   category: "Bumshort",
   price: 7500,
   sizes: ["L"],
-  stock: 1,
-  image: "plain-bumshort.jpg"
-}
-  },
-
-  {
+  colours: {
+    "One Colour": {
+      stock: 1,
+      images: ["plain-bumshort.jpeg"]
+    }
+  }
+},
+{
   id: 8,
   name: "Stone Sexy",
   category: "gowns",
   price: 23500,
   sizes: ["S", "M", "L"],
-  stock: 999,
-  image: "stone-sexy.jpeg"
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["stone-sexy.jpeg"]
+    }
+  }
 },
-
- {
+{
   id: 9,
   name: "Sexy Rope",
   category: "jumpsuit",
   price: 22500,
   sizes: ["S", "M", "L"],
-  stock: 999,
-  image: "sexy-rope.jpeg"
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy-rope.jpeg"]
+    }
+  }
 },
-
   {
   id: 10,
   name: "Pinky Set",
@@ -401,12 +412,10 @@ const products = [
     }
 },
 {
-
-{
-  id: 30,
+  id: 30,  
   name: "Classy Baggy",
   price: 28500,
-  category: "baggy jeans",
+  category: "baggy jean",
   sizes: ["S", "M", "L", "XL"],
   colours: {
     Blue: {
