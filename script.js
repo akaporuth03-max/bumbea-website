@@ -2264,11 +2264,6 @@ document.getElementById("checkoutButton")
 // WHATSAPP CONTACT LINKS
 // ======================================
 
-document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
-    link.href = "https://wa.me/2349040041973";
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-});
 
 // ======================================
 // COMPLAINT FORM
