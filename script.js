@@ -2304,7 +2304,43 @@ if (yearElement) {
 
 displayProducts("__none__");
 updateCart();
+// CLEAR CART AFTER SUCCESSFUL PAYSTACK PAYMENT
+(async function verifyPaidOrder() {
+  const params = new URLSearchParams(window.location.search);
+  const reference = params.get("reference");
 
+  if (!reference) return;
+
+  try {
+    const response = await fetch("/.netlify/functions/verify-payment", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ reference })
+    });
+
+    const result = await response.json();
+
+    if (response.ok && result.success) {
+      cart = [];
+      saveCart();
+      updateCart();
+
+      params.delete("reference");
+      params.delete("trxref");
+
+      const cleanUrl = window.location.pathname +
+        (params.toString() ? "?" + params.toString() : "");
+
+      window.history.replaceState({}, "", cleanUrl);
+
+      alert("Payment successful! Thank you for shopping with Bumbea ❤️");
+    }
+  } catch (error) {
+    console.error("Payment verification failed:", error);
+  }
+})();
 // SHOP PAGE CATEGORY BUTTONS
 const shopCategories = document.getElementById("shopCategories");
 const isShopPage = window.location.pathname.endsWith("shop.html");
