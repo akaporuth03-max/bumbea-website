@@ -97,7 +97,7 @@ const products = [
   colours: {
     "One Colour": {
       stock: 1,
-      images: ["belt-bumshort.jpeg"]
+      images: ["belt bumshort.jpeg"]
     }
   }
 },
@@ -110,7 +110,7 @@ const products = [
   colours: {
     "One Colour": {
       stock: 1,
-      images: ["jean-bumshort.jpeg"]
+      images: ["jean bumshort.jpeg"]
     }
   }
 },
@@ -136,7 +136,7 @@ const products = [
   colours: {
     "One Colour": {
       stock: 999,
-      images: ["stone-sexy.jpeg"]
+      images: ["stone sexy.jpeg"]
     }
   }
 },
@@ -149,7 +149,7 @@ const products = [
   colours: {
     "One Colour": {
       stock: 999,
-      images: ["sexy-rope.jpeg"]
+      images: ["sexy rope.jpeg"]
     }
   }
 },
@@ -266,11 +266,11 @@ const products = [
   colours: {
     Yellow: {
       stock: 999,
-      images: ["fly girl set .jpeg"]
+      images: ["fly girl set.jpeg"]
     },
     Blue: {
       stock: 999,
-      images: ["fly girl set .jpeg"]
+      images: ["fly girl set.jpeg"]
     }
   }
 },
