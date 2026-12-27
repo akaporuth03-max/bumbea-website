@@ -84,41 +84,35 @@ exports.handler = async (event) => {
     }
 let deliveryFee = 0;
 
-    if (delivery?.method === "delivery") {
-      if (
-        !delivery.name ||
-        !delivery.phone ||
-        !delivery.state ||
-        !delivery.city ||
-        !delivery.address
-      ) {
-        return {
-          statusCode: 400,
-          body: JSON.stringify({
-            message: "Please provide complete delivery details."
-          })
-        };
-      }
+if (delivery?.method === "delivery") {
+  const whatsappPhone = String(delivery.whatsappPhone || "").trim();
+  const phone = String(delivery.phone || "").trim();
 
-      if (Number(delivery.deliveryFee) === 4000) {
-        const isPortHarcourt =
-          delivery.state.toLowerCase().includes("rivers") &&
-          delivery.city.toLowerCase().includes("port harcourt");
+  if (
+    !delivery.name ||
+    !whatsappPhone ||
+    !phone ||
+    !delivery.state ||
+    !delivery.city ||
+    !delivery.address
+  ) {
+    return {
+      statusCode: 400,
+      body: JSON.stringify({
+        message: "Please provide complete delivery details."
+      })
+    };
+  }
 
-        if (!isPortHarcourt) {
-          return {
-            statusCode: 400,
-            body: JSON.stringify({
-              message: "The ₦4,000 delivery fee is only for Port Harcourt."
-            })
-          };
-        }
+  const state = delivery.state.trim().toLowerCase();
+  const city = delivery.city.trim().toLowerCase();
 
-        deliveryFee = 4000;
-      }
-    }
+  const isPortHarcourt =
+    state.includes("rivers") &&
+    city.includes("port harcourt");
 
-    total += deliveryFee;
+  deliveryFee = isPortHarcourt ? 4000 : 5000;
+}
     if (!process.env.PAYSTACK_SECRET_KEY) {
       throw new Error("Paystack secret key is not configured.");
     }
@@ -140,7 +134,8 @@ const reference = `BUMBEA-${Date.now()}`;
   metadata: {
     delivery_method: delivery?.method || "pickup",
     delivery_name: delivery?.name || "",
-    delivery_phone: delivery?.phone || "",
+    delivery_whatsapp_phone: delivery?.whatsappPhone || "",
+delivery_phone: delivery?.phone || "",
     delivery_state: delivery?.state || "",
     delivery_city: delivery?.city || "",
     delivery_address: delivery?.address || "",
@@ -168,10 +163,20 @@ const reference = `BUMBEA-${Date.now()}`;
         value: delivery?.method || "pickup"
       },
       {
-        display_name: "Delivery Address",
-        variable_name: "delivery_address_display",
-        value: delivery?.address || "Pickup"
-      }
+  display_name: "Delivery Address",
+  variable_name: "delivery_address_display",
+  value: delivery?.address || "Pickup"
+},
+{
+  display_name: "Customer WhatsApp",
+  variable_name: "customer_whatsapp",
+  value: delivery?.whatsappPhone || ""
+},
+{
+  display_name: "Delivery Call Number",
+  variable_name: "delivery_call_number",
+  value: delivery?.phone || ""
+}
     ]
   }
 })
