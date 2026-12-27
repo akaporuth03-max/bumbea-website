@@ -69,7 +69,7 @@ const products = [
   {
     id: 4,
     name: "Basic Top",
-    price: 100,
+    price: 4800,
     category: "basic tops",
     sizes: ["Small", "Medium"],
     colours: {
