@@ -177,6 +177,9 @@ const reference = `BUMBEA-${Date.now()}`;
 })
       }
     );
+
+    const result = await response.json();
+
     if (!response.ok || !result.status) {
       return {
         statusCode: 400,
