@@ -113,6 +113,7 @@ if (delivery?.method === "delivery") {
 
   deliveryFee = isPortHarcourt ? 4000 : 5000;
 }
+    total += deliveryFee;
     if (!process.env.PAYSTACK_SECRET_KEY) {
       throw new Error("Paystack secret key is not configured.");
     }
