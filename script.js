@@ -123,7 +123,7 @@ const products = [
   colours: {
     "One Colour": {
       stock: 1,
-      images: ["plain-bumshort.jpeg"]
+      images: ["plain bumshort.jpeg"]
     }
   }
 },
