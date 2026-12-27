@@ -41,7 +41,7 @@ const products = [
   {
   id: 2,
   name: "Sexy Capri Jean",
-  price: 8000,
+  price: 100,
   category: "capri jean",
   sizes: ["S", "M", "L"],
   colours: {
