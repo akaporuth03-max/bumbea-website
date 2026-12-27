@@ -131,7 +131,7 @@ const reference = `BUMBEA-${Date.now()}`;
   amount: total * 100,
   reference,
   currency: "NGN",
-  callback_url: "https://bumbea.name.ng/",
+  callback_url: "https://bumbea.name.ng/shop.html",
   metadata: {
     delivery_method: delivery?.method || "pickup",
     delivery_name: delivery?.name || "",
