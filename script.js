@@ -3,10 +3,9 @@
 // ======================================
 
 const STORE = {
-  whatsapp: "2349040041973",
+  whatsapp: "",
   currency: "₦"
 };
-
 // ======================================
 // PRODUCT COLLECTION
 // Images are in the main BUMBEA WEBSITE folder.
