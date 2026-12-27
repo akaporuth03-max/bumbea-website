@@ -134,51 +134,49 @@ const reference = `BUMBEA-${Date.now()}`;
         body: JSON.stringify({
   email,
   amount: total * 100,
-          reference,
+  reference,
   currency: "NGN",
   callback_url: "https://bumbea.name.ng/",
   metadata: {
-  delivery_method: delivery?.method || "pickup",
-  delivery_name: delivery?.name || "",
-  delivery_phone: delivery?.phone || "",
-  delivery_state: delivery?.state || "",
-  delivery_city: delivery?.city || "",
-  delivery_address: delivery?.address || "",
-  delivery_fee: deliveryFee,
+    delivery_method: delivery?.method || "pickup",
+    delivery_name: delivery?.name || "",
+    delivery_phone: delivery?.phone || "",
+    delivery_state: delivery?.state || "",
+    delivery_city: delivery?.city || "",
+    delivery_address: delivery?.address || "",
+    delivery_fee: deliveryFee,
 
-  items: items.map(item => ({
-    id: item.id,
-    quantity: item.quantity,
-    name: item.name || "",
-    color: item.color || "",
-    size: item.size || ""
-  })),
+    items: items.map(item => ({
+      id: item.id,
+      quantity: item.quantity,
+      name: item.name || "",
+      color: item.color || "",
+      size: item.size || ""
+    })),
 
-  custom_fields: [
-    {
-      display_name: "Order Items",
-      variable_name: "order_items",
-      value: items.map(item =>
-        `${item.name || `Product ID ${item.id}`} x ${item.quantity}${item.color ? `, Color: ${item.color}` : ""}${item.size ? `, Size: ${item.size}` : ""}`
-      ).join("; ")
-    },
-    {
-      display_name: "Delivery Method",
-      variable_name: "delivery_method_display",
-      value: delivery?.method || "pickup"
-    },
-    {
-      display_name: "Delivery Address",
-      variable_name: "delivery_address_display",
-      value: delivery?.address || "Pickup"
-    }
-  ]
-}
+    custom_fields: [
+      {
+        display_name: "Order Items",
+        variable_name: "order_items",
+        value: items.map(item =>
+          `${item.name || `Product ID ${item.id}`} x ${item.quantity}${item.color ? `, Color: ${item.color}` : ""}${item.size ? `, Size: ${item.size}` : ""}`
+        ).join("; ")
+      },
+      {
+        display_name: "Delivery Method",
+        variable_name: "delivery_method_display",
+        value: delivery?.method || "pickup"
+      },
+      {
+        display_name: "Delivery Address",
+        variable_name: "delivery_address_display",
+        value: delivery?.address || "Pickup"
+      }
+    ]
+  }
+})
       }
     );
-
-    const result = await response.json();
-
     if (!response.ok || !result.status) {
       return {
         statusCode: 400,
