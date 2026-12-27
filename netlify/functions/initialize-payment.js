@@ -150,7 +150,7 @@ const reference = `BUMBEA-${Date.now()}`;
       id: item.id,
       quantity: item.quantity,
       name: item.name || "",
-      color: item.color || "",
+      color: item.colour || item.color || "",
       size: item.size || ""
     })),
 
@@ -159,7 +159,7 @@ const reference = `BUMBEA-${Date.now()}`;
         display_name: "Order Items",
         variable_name: "order_items",
         value: items.map(item =>
-          `${item.name || `Product ID ${item.id}`} x ${item.quantity}${item.color ? `, Color: ${item.color}` : ""}${item.size ? `, Size: ${item.size}` : ""}`
+          `${item.name || `Product ID ${item.id}`} x ${item.quantity}${(item.colour || item.color) ? `, Colour: ${item.colour || item.color}` : ""}${item.size ? `, Size: ${item.size}` : ""}`
         ).join("; ")
       },
       {
