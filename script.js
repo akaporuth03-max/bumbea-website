@@ -2142,13 +2142,15 @@ document.querySelectorAll(".category").forEach(button => {
 });
 
 // ======================================
-// WHATSAPP CHECKOUT
+// ======================================
+// PAYSTACK CHECKOUT
 // ======================================
 
 // Show or hide delivery fields
 document.querySelectorAll('input[name="deliveryOption"]').forEach(option => {
   option.addEventListener("change", () => {
     const deliveryFields = document.getElementById("deliveryFields");
+
     if (deliveryFields) {
       deliveryFields.style.display =
         document.querySelector('input[name="deliveryOption"]:checked')?.value === "delivery"
@@ -2156,6 +2158,26 @@ document.querySelectorAll('input[name="deliveryOption"]').forEach(option => {
           : "none";
     }
   });
+});
+
+// Same number checkbox
+const samePhoneCheckbox = document.getElementById("samePhone");
+const whatsappPhoneInput = document.getElementById("whatsappPhone");
+const deliveryPhoneInput = document.getElementById("deliveryPhone");
+
+samePhoneCheckbox?.addEventListener("change", () => {
+  if (samePhoneCheckbox.checked) {
+    deliveryPhoneInput.value = whatsappPhoneInput.value.trim();
+    deliveryPhoneInput.readOnly = true;
+  } else {
+    deliveryPhoneInput.readOnly = false;
+  }
+});
+
+whatsappPhoneInput?.addEventListener("input", () => {
+  if (samePhoneCheckbox?.checked) {
+    deliveryPhoneInput.value = whatsappPhoneInput.value.trim();
+  }
 });
 
 // Paystack checkout
@@ -2179,6 +2201,7 @@ document.getElementById("checkoutButton")
     let deliveryDetails = {
       method: "pickup",
       name: "",
+      whatsappPhone: "",
       phone: "",
       state: "",
       city: "",
@@ -2188,45 +2211,32 @@ document.getElementById("checkoutButton")
 
     if (deliveryOption === "delivery") {
       const name = document.getElementById("deliveryName").value.trim();
-      const phone = document.getElementById("deliveryPhone").value.trim();
+      const whatsappPhone = whatsappPhoneInput.value.trim();
+      const phone = deliveryPhoneInput.value.trim();
       const state = document.getElementById("deliveryState").value.trim();
       const city = document.getElementById("deliveryCity").value.trim();
       const address = document.getElementById("deliveryAddress").value.trim();
 
-      if (!name || !phone || !state || !city || !address) {
-        alert("Please complete your delivery details.");
+      if (!name || !whatsappPhone || !phone || !state || !city || !address) {
+        alert("Please complete all delivery details and phone numbers.");
         return;
       }
-
-      const includeDelivery =
-        document.getElementById("includeDelivery").checked;
 
       const isPortHarcourt =
         state.toLowerCase().includes("rivers") &&
         city.toLowerCase().includes("port harcourt");
 
-      if (includeDelivery && !isPortHarcourt) {
-        alert("The ₦4,000 delivery option is only for Port Harcourt.");
-        return;
-      }
-
       deliveryDetails = {
         method: "delivery",
         name,
+        whatsappPhone,
         phone,
         state,
         city,
         address,
-        deliveryFee: includeDelivery ? 4000 : 0
+        deliveryFee: isPortHarcourt ? 4000 : 5000
       };
     }
-
-    const total = cart.reduce(
-      (sum, item) => sum + item.price * item.quantity,
-      0
-    );
-
-    const amountToPay = total + deliveryDetails.deliveryFee;
 
     try {
       const response = await fetch(
@@ -2238,7 +2248,6 @@ document.getElementById("checkoutButton")
           },
           body: JSON.stringify({
             email,
-            amount: amountToPay,
             items: cart,
             delivery: deliveryDetails
           })
