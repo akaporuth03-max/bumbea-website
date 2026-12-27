@@ -122,7 +122,7 @@ let deliveryFee = 0;
     if (!process.env.PAYSTACK_SECRET_KEY) {
       throw new Error("Paystack secret key is not configured.");
     }
-
+const reference = `BUMBEA-${Date.now()}`;
     const response = await fetch(
       "https://api.paystack.co/transaction/initialize",
       {
@@ -134,6 +134,7 @@ let deliveryFee = 0;
         body: JSON.stringify({
   email,
   amount: total * 100,
+          reference,
   currency: "NGN",
   callback_url: "https://bumbea.name.ng/",
   metadata: {
@@ -143,7 +144,14 @@ let deliveryFee = 0;
     delivery_state: delivery?.state || "",
     delivery_city: delivery?.city || "",
     delivery_address: delivery?.address || "",
-    delivery_fee: deliveryFee
+    delivery_fee: deliveryFee,
+items: items.map(item => ({
+  id: item.id,
+  quantity: item.quantity,
+  name: item.name || "",
+  color: item.color || "",
+  size: item.size || ""
+}))
   }
 })
       }
