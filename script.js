@@ -29,7 +29,7 @@ const products = [
       images: ["green capri jean.jpeg"]
     },
     Pink: {
-      stock: 2,
+      stock: 0,
       images: ["pink capri jean 1.jpeg"]
     },
     White: {
@@ -45,10 +45,10 @@ const products = [
     category: "sets",
     sizes: ["Small", "Medium"],
     colours: {
-      Green: { stock: 1, images: ["checkers combo 3.jpeg" ] },
-      Pink: { stock: 1, images: ["checkers combo 1.jpeg"] },
-      White: { stock: 1, images: ["checkers combo 2.jpeg"] },
-      Red: { stock: 1, images: ["checkers combo 4.jpeg"] }
+      Green: { stock: 0, images: ["checkers combo 3.jpeg" ] },
+      Pink: { stock: 0, images: ["checkers combo 1.jpeg"] },
+      White: { stock: 0, images: ["checkers combo 2.jpeg"] },
+      Red: { stock: 0, images: ["checkers combo 4.jpeg"] }
     }
   },
 
@@ -59,7 +59,7 @@ const products = [
     category: "checkers",
     sizes: ["Small", "Medium"],
     colours: {
-      Green: { stock: 2, images: ["checkers top 3.jpeg"] },
+      Green: { stock: 0, images: ["checkers top 3.jpeg"] },
       Red: { stock: 0, images: ["checkers top 4.jpeg"] },
       Purple: { stock: 0, images: ["checkers top 2.jpeg"] },
       "Mixed Colour": { stock: 0, images: ["checkers top 1.jpeg",] }
@@ -268,7 +268,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "One color": { stock: 1, images: ["my pleasure top.jpeg"] }
+    "One color": { stock: 0, images: ["my pleasure top.jpeg"] }
   }
 },
 {
@@ -278,7 +278,7 @@ const products = [
   category: "basic top",
   sizes: ["One size"],
   colours: {
-    "Red": { stock: 1, images: ["the best way top.jpeg"] }
+    "Red": { stock: 0, images: ["the best way top.jpeg"] }
   }
 },
 {
@@ -319,11 +319,11 @@ const products = [
     sizes: ["Yellow", "Pink"],
     colours: {
         "Yellow": {
-            stock: 2,
+            stock: 0,
             images: ["yellow bubble pant.jpeg"]
         },
         "Pink": {
-            stock: 1,
+            stock: 0,
             images: ["pink bubble pant.jpeg"]
         }
     }
@@ -336,7 +336,7 @@ const products = [
     sizes: ["Medium"],
     colours: {
         "Lilac": {
-            stock: 1,
+            stock: 0,
             images: ["crop shirt 1.jpeg"]
         },
         "Blue": {
@@ -378,7 +378,7 @@ const products = [
     sizes: ["Large"],
     colours: {
         "Black": {
-            stock: 0,
+            stock: 1,
             images: ["black baggy jean.jpeg"]
         }
     }
