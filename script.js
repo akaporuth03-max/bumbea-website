@@ -1482,7 +1482,7 @@ const products = [
   category: "shirts",
   sizes: ["S", "M", "L", "XL"],
   colours: {
-    "Green": { stock: 999, images: ["floral bloom.jpeg"] },
+    "Green": { stock: 999, images: ["floral bloom 1.jpeg"] },
     "White": { stock: 999, images: ["floral bloom 2.jpeg"] }
   }
 },
@@ -1493,7 +1493,7 @@ const products = [
   category: "shirts",
   sizes: ["S", "M", "L", "XL"],
   colours: {
-    "White": { stock: 999, images: ["garden bloom 1.jpeg"] },
+    "White": { stock: 999, images: ["garden bloom .jpeg"] },
     "Brown": { stock: 999, images: ["garden bloom 2.jpeg"] }
   }
 },
@@ -1956,19 +1956,19 @@ const products = [
   colours: {
     White: {
       stock: 2,
-      images: ["plain tee.jpeg"]
+      images: ["plain tees.jpeg"]
     },
     Black: {
       stock: 1,
-      images: ["plain tee.jpeg"]
+      images: ["plain tees.jpeg"]
     },
     Red: {
       stock: 1,
-      images: ["plain tee.jpeg"]
+      images: ["plain tees.jpeg"]
     },
     Blue: {
       stock: 1,
-      images: ["plain tee.jpeg"]
+      images: ["plain tees.jpeg"]
     }
   }
 },
@@ -2080,7 +2080,36 @@ const products = [
     }
   }
 },
-  
+{
+  id: 173,
+  name: "Hot Gown",
+  category: "gowns",
+  price: 20500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Black: {
+      stock: 999,
+      images: ["hot gown.jpeg"]
+    },
+    Red: {
+      stock: 999,
+      images: ["hot gown.jpeg"]
+    }
+  }
+},
+  {
+  id: 174,
+  name: "Print Gown",
+  category: "gowns",
+  price: 20500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["print gown.jpeg"]
+    }
+  }
+},
 ];
 
 // ======================================
