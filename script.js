@@ -91,7 +91,7 @@ const products = [
  {
   id: 5,
   name: "Belt Bumshort",
-  category: "Bumshorts",
+  category: "bumshorts",
   price: 8000,
   sizes: ["M", "L"],
   colours: {
@@ -104,7 +104,7 @@ const products = [
 {
   id: 6,
   name: "Jean Bumshort",
-  category: "Bumshorts",
+  category: "bumshorts",
   price: 6500,
   sizes: ["L"],
   colours: {
@@ -117,7 +117,7 @@ const products = [
 {
   id: 7,
   name: "Plain Bumshort",
-  category: "Bumshorts",
+  category: "bumshorts",
   price: 7500,
   sizes: ["L"],
   colours: {
@@ -2470,19 +2470,28 @@ document.querySelectorAll(".category").forEach(button => {
 // PAYSTACK CHECKOUT
 // ======================================
 
-// Show or hide delivery fields
-document.querySelectorAll('input[name="deliveryOption"]').forEach(option => {
-  option.addEventListener("change", () => {
-    const deliveryFields = document.getElementById("deliveryFields");
+// Show or hide pickup and delivery fields
+function updateDeliveryFields() {
+  const selectedOption =
+    document.querySelector('input[name="deliveryOption"]:checked')?.value;
 
-    if (deliveryFields) {
-      deliveryFields.style.display =
-        document.querySelector('input[name="deliveryOption"]:checked')?.value === "delivery"
-          ? "block"
-          : "none";
-    }
-  });
+  const pickupFields = document.getElementById("pickupFields");
+  const deliveryFields = document.getElementById("deliveryFields");
+
+  if (pickupFields) {
+    pickupFields.style.display = selectedOption === "pickup" ? "block" : "none";
+  }
+
+  if (deliveryFields) {
+    deliveryFields.style.display = selectedOption === "delivery" ? "block" : "none";
+  }
+}
+
+document.querySelectorAll('input[name="deliveryOption"]').forEach(option => {
+  option.addEventListener("change", updateDeliveryFields);
 });
+
+updateDeliveryFields();
 
 // Same number checkbox
 const samePhoneCheckbox = document.getElementById("samePhone");
@@ -2523,15 +2532,15 @@ document.getElementById("checkoutButton")
       document.querySelector('input[name="deliveryOption"]:checked')?.value || "pickup";
 
     let deliveryDetails = {
-      method: "pickup",
-      name: "",
-      whatsappPhone: "",
-      phone: "",
-      state: "",
-      city: "",
-      address: "",
-      deliveryFee: 0
-    };
+  method: "pickup",
+  name: "",
+  whatsappPhone: document.getElementById("pickupWhatsApp").value.trim(),
+  phone: document.getElementById("pickupPhone").value.trim(),
+  state: "",
+  city: "",
+  address: "",
+  deliveryFee: 0
+};
 
     if (deliveryOption === "delivery") {
       const name = document.getElementById("deliveryName").value.trim();
@@ -2561,7 +2570,12 @@ document.getElementById("checkoutButton")
         deliveryFee: isPortHarcourt ? 4000 : 5000
       };
     }
-
+if (deliveryOption === "pickup") {
+  if (!deliveryDetails.whatsappPhone || !deliveryDetails.phone) {
+    alert("Please enter your WhatsApp number and call number for pickup.");
+    return;
+  }
+}
     try {
       const response = await fetch(
         "/.netlify/functions/initialize-payment",
