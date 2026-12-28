@@ -91,7 +91,7 @@ const products = [
  {
   id: 5,
   name: "Belt Bumshort",
-  category: "Bumshort",
+  category: "Bumshorts",
   price: 8000,
   sizes: ["M", "L"],
   colours: {
@@ -104,7 +104,7 @@ const products = [
 {
   id: 6,
   name: "Jean Bumshort",
-  category: "Bumshort",
+  category: "Bumshorts",
   price: 6500,
   sizes: ["L"],
   colours: {
@@ -117,7 +117,7 @@ const products = [
 {
   id: 7,
   name: "Plain Bumshort",
-  category: "Bumshort",
+  category: "Bumshorts",
   price: 7500,
   sizes: ["L"],
   colours: {
@@ -342,7 +342,7 @@ const products = [
             images: ["crop shirt 1.jpeg"]
         },
         "Blue": {
-            stock: 1,
+            stock: 0,
             images: ["crop shirt 2.jpeg"]
         },
         "Yellow": {
@@ -380,7 +380,7 @@ const products = [
     sizes: ["Large"],
     colours: {
         "Black": {
-            stock: 1,
+            stock: 0,
             images: ["black baggy jean.jpeg"]
         }
     }
@@ -393,7 +393,7 @@ const products = [
     sizes: ["Medium"],
     colours: {
         "Blue": {
-            stock: 1,
+            stock: 0,
             images: ["miu miu baggy jean.jpeg"]
         }
     }
@@ -1747,6 +1747,340 @@ const products = [
     "Burgundy": { stock: 999, images: ["pleated glamour.jpeg"] }
   }
 },
+  {
+  id: 152,
+  name: "Reserved Girl",
+  category: "gowns",
+  price: 23500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Purple: {
+      stock: 999,
+      images: ["reserved girl.jpeg"]
+    },
+    Cream: {
+      stock: 999,
+      images: ["reserved girl 2.jpeg"]
+    }
+  }
+},
+  {
+  id: 153,
+  name: "Sexy Girl",
+  category: "jumpsuit",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy girl.jpeg"]
+    }
+  }
+},
+  {
+  id: 154,
+  name: "Creamer",
+  category: "two piece",
+  price: 20500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["creamer.jpeg"]
+    }
+  }
+},
+  {
+  id: 155,
+  name: "Goddess",
+  category: "gowns",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Red: {
+      stock: 999,
+      images: ["goddess.jpeg"]
+    },
+    Black: {
+      stock: 999,
+      images: ["goddess.jpeg"]
+    }
+  }
+},
+  {
+  id: 156,
+  name: "Diva",
+  category: "trending",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Pink: {
+      stock: 999,
+      images: ["diva .jpeg"]
+    },
+    Red: {
+      stock: 999,
+      images: ["diva red.jpeg"]
+    },
+    Cream: {
+      stock: 999,
+      images: ["diva cream.jpeg"]
+    }
+  }
+},
+  {
+  id: 157,
+  name: "Sexy Bubu",
+  category: "gowns",
+  price: 24500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Red: {
+      stock: 999,
+      images: ["sexy bubu 1.jpeg"]
+    },
+    Brown: {
+      stock: 999,
+      images: ["sexy bubu 2.jpeg"]
+    }
+  }
+},
+  {
+  id: 158,
+  name: "Sexy Diva",
+  category: "gowns",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Pink: {
+      stock: 999,
+      images: ["sexy diva 3.jpeg"]
+    },
+    Red: {
+      stock: 999,
+      images: ["sexy diva 1.jpeg"]
+    },
+    White: {
+      stock: 999,
+      images: ["sexy diva 2.jpeg"]
+    }
+  }
+},
+  {
+  id: 159,
+  name: "Cherry",
+  category: "two piece",
+  price: 20500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["cherry.jpeg"]
+    }
+  }
+},
+  {
+  id: 160,
+  name: "Blossom",
+  category: "gowns",
+  price: 31500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Lilac: {
+      stock: 999,
+      images: ["blossom 3.jpeg"]
+    },
+    Pink: {
+      stock: 999,
+      images: ["blossom 1.jpeg"]
+    },
+    "Sea Green": {
+      stock: 999,
+      images: ["blossom 1.jpeg"]
+    },
+    Blue: {
+      stock: 999,
+      images: ["blossom 4.jpeg"]
+    },
+    Orange: {
+      stock: 999,
+      images: ["blossom 2.jpeg"]
+    }
+  }
+},
+  {
+  id: 161,
+  name: "Sexy Bad Girl",
+  category: "jumpsuit",
+  price: 23500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy bad girl.jpeg"]
+    }
+  }
+},
+  {
+  id: 162,
+  name: "Sexy Peace",
+  category: "gowns",
+  price: 23500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy peace.jpeg"]
+    }
+  }
+},
+  {
+  id: 163,
+  name: "Classy Chic",
+  category: "gowns",
+  price: 26500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["classy chic.jpeg"]
+    }
+  }
+},
+  {
+  id: 164,
+  name: "Plain Tee",
+  category: "shirts",
+  price: 7000,
+  sizes: ["M", "L", "XL", "XXL"],
+  colours: {
+    White: {
+      stock: 2,
+      images: ["plain tee.jpeg"]
+    },
+    Black: {
+      stock: 1,
+      images: ["plain tee.jpeg"]
+    },
+    Red: {
+      stock: 1,
+      images: ["plain tee.jpeg"]
+    },
+    Blue: {
+      stock: 1,
+      images: ["plain tee.jpeg"]
+    }
+  }
+},
+  {
+  id: 165,
+  name: "Black Diva",
+  category: "gowns",
+  price: 23500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    Black: {
+      stock: 999,
+      images: ["black diva.jpeg"]
+    }
+  }
+},
+  {
+  id: 166,
+  name: "Boot Cut Jean",
+  category: "baggy jean",
+  price: 24500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "Light Blue": {
+      stock: 999,
+      images: ["boot cut jean 1.jpeg"]
+    },
+    "Dark Blue": {
+      stock: 999,
+      images: ["boot cut jean 2.jpeg"]
+    }
+  }
+},
+{
+  id: 167,
+  name: "Trending Baggy",
+  category: "baggy jean",
+  price: 26500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["trending baggy.jpeg"]
+    }
+  }
+},
+{
+  id: 168,
+  name: "Sexy Baggy",
+  category: "baggy jean",
+  price: 24500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy baggy.jpeg"]
+    }
+  }
+},
+{
+  id: 169,
+  name: "Cooperate Baggy",
+  category: "baggy jean",
+  price: 26500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["cooperate baggy.jpeg"]
+    }
+  }
+},
+{
+  id: 170,
+  name: "Sexy Bootcut",
+  category: "baggy jean",
+  price: 24500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["sexy boot cut.jpeg"]
+    }
+  }
+},
+{
+  id: 171,
+  name: "Rare Jean",
+  category: "baggy jean",
+  price: 26500,
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["rare jean.jpeg"]
+    }
+  }
+},
+{
+  id: 172,
+  name: "Orange Girly",
+  category: "gowns",
+  price: 22500,
+  sizes: ["S", "M", "L"],
+  colours: {
+    "One Colour": {
+      stock: 999,
+      images: ["orange girly.jpeg"]
+    }
+  }
+},
+  
 ];
 
 // ======================================
