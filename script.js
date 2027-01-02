@@ -2319,19 +2319,6 @@ const products = [
   }
 },
 {
-  id: 191,
-  name: "Orange Kitty Shirt",
-  category: "crop shirts",
-  price: 6000,
-  sizes: ["S", "M"],
-  colours: {
-    Orange: {
-      stock: 1,
-      images: ["orange kitty shirt.jpeg"]
-    }
-  }
-},
-{
   id: 192,
   name: "Blue Kitty Shirt",
   category: "crop shirts",
