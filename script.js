@@ -2110,6 +2110,305 @@ const products = [
     }
   }
 },
+  {
+  id: 175,
+  name: "Blue Capri Set",
+  category: "sets",
+  price: 13000,
+  sizes: ["M"],
+  colours: {
+    Blue: {
+      stock: 1,
+      images: ["blue capri set.jpeg"]
+    }
+  }
+},
+{
+  id: 176,
+  name: "Black Capri Set",
+  category: "sets",
+  price: 13000,
+  sizes: ["M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black capri set.jpeg"]
+    }
+  }
+},
+{
+  id: 177,
+  name: "Black Checkered Shirt",
+  category: "Checkers crop shirt",
+  price: 6500,
+  sizes: ["M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black checkered shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 178,
+  name: "Brown Checkered Shirt",
+  category: "Checkers crop shirt",
+  price: 6500,
+  sizes: ["M"],
+  colours: {
+    Brown: {
+      stock: 1,
+      images: ["brown checkered shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 179,
+  name: "Classic Capri Jean",
+  category: "Capri jean",
+  price: 8000,
+  sizes: ["M"],
+  colours: {
+    "One Colour": {
+      stock: 1,
+      images: ["classic capri jean.jpeg"]
+    }
+  }
+},
+{
+  id: 180,
+  name: "Red Checkered Set",
+  category: "Checkers crop shirt ",
+  price: 13,000
+  sizes: ["M"],
+  colours: {
+    Red: {
+      stock: 1,
+      images: ["red checkered set.jpeg"]
+    }
+  }
+},
+{
+  id: 181,
+  name: "Peach Checkered Shirt",
+  category: "Checkers crop shirt",
+  price: 6500,
+  sizes: ["M"],
+  colours: {
+    Peach: {
+      stock: 1,
+      images: ["peach checkered shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 182,
+  name: "Black Studded Shorts",
+  category: "Jorts",
+  price: 8000,
+  sizes: ["M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black studded shorts.jpeg"]
+    }
+  }
+},
+{
+  id: 183,
+  name: "Blue Studded Shorts",
+  category: "Jorts",
+  price: 8000,
+  sizes: ["M"],
+  colours: {
+    Blue: {
+      stock: 1,
+      images: ["blue studded shorts.jpeg"]
+    }
+  }
+},
+  {
+  id: 184,
+  name: "Blue Studded Shorts 2",
+  category: "Jorts",
+  price: 8000,
+  sizes: ["L"],
+  colours: {
+    Blue: {
+      stock: 1,
+      images: ["blue studded shorts 2.jpeg"]
+    }
+  }
+},
+{
+  id: 185,
+  name: "Black Studded Shorts 2",
+  category: "Jorts",
+  price: 8000,
+  sizes: ["M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black studded shorts 2.jpeg"]
+    }
+  }
+},
+{
+  id: 186,
+  name: "Grey Studded Shorts",
+  category: "Jorts",
+  price: 8000,
+  sizes: ["L"],
+  colours: {
+    Grey: {
+      stock: 1,
+      images: ["grey studded shorts.jpeg"]
+    }
+  }
+},
+{
+  id: 187,
+  name: "Pink Kitty Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Pink: {
+      stock: 1,
+      images: ["pink kitty shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 188,
+  name: "Red Kitty Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Red: {
+      stock: 1,
+      images: ["red kitty shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 189,
+  name: "Black Girl Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black girl shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 190,
+  name: "Orange Bear Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Orange: {
+      stock: 1,
+      images: ["orange bear shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 191,
+  name: "Orange Kitty Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Orange: {
+      stock: 1,
+      images: ["orange kitty shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 192,
+  name: "Blue Kitty Shirt",
+  category: "Crop shirts",
+  price: 6000,
+  sizes: ["S", "M"],
+  colours: {
+    Blue: {
+      stock: 1,
+      images: ["blue kitty shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 193,
+  name: "Red Checkered Shirt",
+  category: "Checkers crop shirt",
+  price: 6500,
+  sizes: ["S", "M"],
+  colours: {
+    Red: {
+      stock: 1,
+      images: ["red checkered shirt.jpeg"]
+    }
+  }
+},
+{
+  id: 194,
+  name: "Blue Capri",
+  category: "capri jean",
+  price: 8000,
+  sizes: ["S", "M"],
+  colours: {
+    Blue: {
+      stock: 1,
+      images: ["blue capri 2.jpeg"]
+    }
+  }
+},
+{
+  id: 195,
+  name: "Black Capri",
+  category: "capri jean",
+  price: 8000,
+  sizes: ["S", "M"],
+  colours: {
+    Black: {
+      stock: 1,
+      images: ["black capri 2.jpeg"]
+    }
+  }
+},
+{
+  id: 196,
+  name: "Peach Checkered Shirt",
+  category: "Checkers crop shirt",
+  price: 6500,
+  sizes: ["S", "M"],
+  colours: {
+    Peach: {
+      stock: 1,
+      images: ["peach checkered shirt.jpeg"]
+    }
+  }
+},
+  {
+  id: 197,
+  name: "Polka Dot Set",
+  category: "sets",
+  price: 12000,
+  sizes: ["S", "M"],
+  colours: {
+    "One Colour": {
+      stock: 1,
+      images: ["polka dot set.jpeg"]
+    }
+  }
+},
 ];
 
 // ======================================
