@@ -2139,7 +2139,7 @@ const products = [
 {
   id: 177,
   name: "Black Checkered Shirt",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2152,7 +2152,7 @@ const products = [
 {
   id: 178,
   name: "Brown Checkered Shirt",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2178,7 +2178,7 @@ const products = [
 {
   id: 180,
   name: "Red Checkered Set",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 13000,
   sizes: ["M"],
   colours: {
@@ -2191,7 +2191,7 @@ const products = [
 {
   id: 181,
   name: "Peach Checkered Shirt",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2204,7 +2204,7 @@ const products = [
 {
   id: 182,
   name: "Black Studded Shorts",
-  category: "Jorts",
+  category: "jorts",
   price: 8000,
   sizes: ["M"],
   colours: {
@@ -2217,7 +2217,7 @@ const products = [
 {
   id: 183,
   name: "Blue Studded Shorts",
-  category: "Jorts",
+  category: "jorts",
   price: 8000,
   sizes: ["M"],
   colours: {
@@ -2230,7 +2230,7 @@ const products = [
   {
   id: 184,
   name: "Blue Studded Shorts 2",
-  category: "Jorts",
+  category: "jorts",
   price: 8000,
   sizes: ["L"],
   colours: {
@@ -2243,7 +2243,7 @@ const products = [
 {
   id: 185,
   name: "Black Studded Shorts 2",
-  category: "Jorts",
+  category: "jorts",
   price: 8000,
   sizes: ["M"],
   colours: {
@@ -2256,7 +2256,7 @@ const products = [
 {
   id: 186,
   name: "Grey Studded Shorts",
-  category: "Jorts",
+  category: "jorts",
   price: 8000,
   sizes: ["L"],
   colours: {
@@ -2269,7 +2269,7 @@ const products = [
 {
   id: 187,
   name: "Pink Kitty Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2282,7 +2282,7 @@ const products = [
 {
   id: 188,
   name: "Red Kitty Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2295,7 +2295,7 @@ const products = [
 {
   id: 189,
   name: "Black Girl Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2308,7 +2308,7 @@ const products = [
 {
   id: 190,
   name: "Orange Bear Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2321,7 +2321,7 @@ const products = [
 {
   id: 191,
   name: "Orange Kitty Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2334,7 +2334,7 @@ const products = [
 {
   id: 192,
   name: "Blue Kitty Shirt",
-  category: "Crop shirts",
+  category: "Crop Shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2347,7 +2347,7 @@ const products = [
 {
   id: 193,
   name: "Red Checkered Shirt",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 6500,
   sizes: ["S", "M"],
   colours: {
@@ -2386,7 +2386,7 @@ const products = [
 {
   id: 196,
   name: "Peach Checkered Shirt",
-  category: "Checkers crop shirt",
+  category: "Checkers Crop Shirt",
   price: 6500,
   sizes: ["S", "M"],
   colours: {
