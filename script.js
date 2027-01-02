@@ -2139,7 +2139,7 @@ const products = [
 {
   id: 177,
   name: "Black Checkered Shirt",
-  category: "Checkers Crop Shirt",
+  category: "checkers",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2152,7 +2152,7 @@ const products = [
 {
   id: 178,
   name: "Brown Checkered Shirt",
-  category: "Checkers Crop Shirt",
+  category: "checkers",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2191,7 +2191,7 @@ const products = [
 {
   id: 181,
   name: "Peach Checkered Shirt",
-  category: "Checkers Crop Shirt",
+  category: "checkers",
   price: 6500,
   sizes: ["M"],
   colours: {
@@ -2236,7 +2236,7 @@ const products = [
   colours: {
     Blue: {
       stock: 1,
-      images: ["blue studded shorts 2.jpeg"]
+      images: ["blue studded short 2.jpeg"]
     }
   }
 },
@@ -2249,7 +2249,7 @@ const products = [
   colours: {
     Black: {
       stock: 1,
-      images: ["black studded shorts 2.jpeg"]
+      images: ["black studded short 2.jpeg"]
     }
   }
 },
@@ -2262,14 +2262,14 @@ const products = [
   colours: {
     Grey: {
       stock: 1,
-      images: ["grey studded shorts.jpeg"]
+      images: ["grey studded short.jpeg"]
     }
   }
 },
 {
   id: 187,
   name: "Pink Kitty Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2282,7 +2282,7 @@ const products = [
 {
   id: 188,
   name: "Red Kitty Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2295,7 +2295,7 @@ const products = [
 {
   id: 189,
   name: "Black Girl Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2308,7 +2308,7 @@ const products = [
 {
   id: 190,
   name: "Orange Bear Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2321,7 +2321,7 @@ const products = [
 {
   id: 191,
   name: "Orange Kitty Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2334,7 +2334,7 @@ const products = [
 {
   id: 192,
   name: "Blue Kitty Shirt",
-  category: "Crop Shirts",
+  category: "crop shirts",
   price: 6000,
   sizes: ["S", "M"],
   colours: {
@@ -2347,7 +2347,7 @@ const products = [
 {
   id: 193,
   name: "Red Checkered Shirt",
-  category: "Checkers Crop Shirt",
+  category: "checkers",
   price: 6500,
   sizes: ["S", "M"],
   colours: {
@@ -2386,7 +2386,7 @@ const products = [
 {
   id: 196,
   name: "Peach Checkered Shirt",
-  category: "Checkers Crop Shirt",
+  category: "checkers",
   price: 6500,
   sizes: ["S", "M"],
   colours: {
