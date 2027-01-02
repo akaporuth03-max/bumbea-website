@@ -2178,8 +2178,8 @@ const products = [
 {
   id: 180,
   name: "Red Checkered Set",
-  category: "Checkers crop shirt ",
-  price: 13000
+  category: "Checkers crop shirt",
+  price: 13000,
   sizes: ["M"],
   colours: {
     Red: {
